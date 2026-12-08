@@ -22,13 +22,12 @@ const CARDS = {
     { key: "review", title: "Review a text", p: "Paste a draft; choose Salt, GraphRAG, RAG, Bare or the neo4j-graphrag pipeline; clauses invoked, recommendation, sanitized version, full forensics.", url: "/", how: "npm run deid:ui -- --stock" },
     { key: "policy", title: "Policy browser", p: "45 CFR 160 and 164 and the HHS guidance on the left; the graph of it — and the salt rules on it — on the right.", url: "/policy", static: true },
     { key: "report", title: "Comparison report", p: "The latest run of every setup on the six drafts, case by case, with the rules explorer.", url: "/report", static: true, extra: "/runs" },
-    { key: "talk", title: "Talking points", p: "Thesis, the Salt introduction, demo beats, numbers, per-panelist angles, questions, limits.", url: "https://claude.ai/artifact/LK8TRHZYWreuPq4heAwS5P", static: true },
   ],
   under: [
     { key: "viewer", title: "Salt viewer", p: "Every bundle in the repo by layer: the de-identification physics, the census, the roster, the registry; patterns in salt and in Cypher; the formalism.", url: "http://127.0.0.1:4747/", port: 4747, how: "npm run explore" },
     { key: "graphrag", title: "neo4j-graphrag service", p: "Neo4j's own library (VectorCypherRetriever, GraphRAG + AnthropicLLM) against the Aura index, as a sidecar the review page and the comparison call.", url: "http://127.0.0.1:4950/health", port: 4950, how: ".venv-graphrag\\Scripts\\python demo/deid/graphrag_service.py" },
     { key: "aura", title: "Aura", p: "The corpus graph with embeddings and the world facts; the shared salt graph for the airline and the desk.", url: "https://console.neo4j.io/", static: true },
-    { key: "repo", title: "The code", p: "demo/deid — physics, reader, drafts, arms, sanitize, the scripts. README has the run lines.", url: "https://github.com/brandonjcampbell/NeoSalt", static: true },
+    { key: "repo", title: "The code", p: "demo/deid — physics, reader, drafts, arms, sanitize, the scripts. README has the run lines.", url: "https://github.com/brandonjcampbell/Salt/tree/main/neo4j", static: true },
   ],
   other: [
     { key: "airline", title: "Airline: five support bots", p: "One fare policy, five setups, the same customer — the first demo, governing what a bot says.", url: "http://127.0.0.1:4849/", port: 4849, how: ".\\start.ps1 -Only airline" },

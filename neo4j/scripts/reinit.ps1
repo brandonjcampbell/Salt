@@ -5,7 +5,7 @@
 #   .\scripts\reinit.ps1 -Resume        after a run that stopped partway: no wipe, no question; steps 4 and 5 only
 #
 # What it does, in order:
-#   1. stops everything start.ps1 and play.ps1 opened (a running app holds its Relate chunk open)
+#   1. stops everything start.ps1 opened (a running app holds its Relate chunk open)
 #   2. empties Aura: every world (the room, deid, desk, airline) and the corpus graphs. Constraints and
 #      indexes stay.
 #   3. moves this machine's demo chunks (data\chunks\*.rl) into data\chunks\before-<when>\ : nothing is deleted here

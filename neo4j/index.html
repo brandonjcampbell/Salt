@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salt on Neo4j</title>
+    <meta
+      name="description"
+      content="AI decisions you can trace back to the policy that applied at the time. Salt on Neo4j: the explainer, the policy browser and the comparison report."
+    />
+    <link rel="icon" href="explorer/favicon.png" />
+    <style>
+      :root {
+        --bg: #1e1e1e;
+        --side: #252526;
+        --line: #3c3c3c;
+        --fg: #d4d4d4;
+        --dim: #9d9d9d;
+        --faint: #6e6e6e;
+        --pink: #e0457b;
+        --pink-bg: #3a1f2a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          16px/1.55 Inter,
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        background: var(--side);
+      }
+      header .wrap {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        height: 52px;
+      }
+      header img {
+        height: 28px;
+        width: auto;
+      }
+      header span {
+        color: var(--dim);
+        font-size: 14px;
+      }
+      header a.src {
+        margin-left: auto;
+        font-size: 14px;
+        color: var(--dim);
+        text-decoration: none;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 5px 12px;
+      }
+      header a.src:hover,
+      header a.src:focus-visible {
+        color: #fff;
+        border-color: var(--faint);
+      }
+      .hero {
+        padding: 64px 0 40px;
+      }
+      .eyebrow {
+        color: var(--pink);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      h1 {
+        color: #fff;
+        font-size: clamp(30px, 4.6vw, 46px);
+        line-height: 1.12;
+        letter-spacing: -0.01em;
+        margin: 12px 0 18px;
+        max-width: 20ch;
+        text-wrap: balance;
+      }
+      .lede {
+        color: var(--dim);
+        font-size: 18px;
+        max-width: 62ch;
+        margin: 0 0 28px;
+      }
+      .cta {
+        display: inline-block;
+        background: var(--pink);
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+        padding: 11px 20px;
+        border-radius: 4px;
+      }
+      .cta:hover,
+      .cta:focus-visible {
+        filter: brightness(1.12);
+      }
+      a:focus-visible {
+        outline: 2px solid var(--pink);
+        outline-offset: 3px;
+      }
+      h2 {
+        color: #fff;
+        font-size: 20px;
+        margin: 0 0 16px;
+      }
+      section {
+        padding: 28px 0;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        background: var(--side);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        overflow: hidden;
+        text-decoration: none;
+        transition: border-color 0.15s;
+      }
+      .card:hover,
+      .card:focus-visible {
+        border-color: var(--pink);
+      }
+      .card img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        object-position: top left;
+        border-bottom: 1px solid var(--line);
+      }
+      .card div {
+        padding: 16px 18px 18px;
+      }
+      .card b {
+        display: block;
+        color: #fff;
+        font-size: 17px;
+        margin-bottom: 6px;
+      }
+      .card p {
+        margin: 0;
+        color: var(--dim);
+        font-size: 14.5px;
+      }
+      .card .go {
+        display: block;
+        margin-top: 12px;
+        color: var(--pink);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .tablebox {
+        overflow-x: auto;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--side);
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 520px;
+        font-size: 15px;
+        font-variant-numeric: tabular-nums;
+      }
+      th,
+      td {
+        padding: 10px 16px;
+        text-align: right;
+        border-bottom: 1px solid var(--line);
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+      }
+      th {
+        color: var(--dim);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tr.salt td {
+        color: #fff;
+      }
+      tr.best td {
+        color: #fff;
+        font-weight: 600;
+        background: var(--pink-bg);
+      }
+      .note {
+        color: var(--dim);
+        font-size: 14.5px;
+        max-width: 78ch;
+        margin: 14px 0 0;
+      }
+      .why {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px 32px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .why li {
+        border-left: 2px solid var(--pink);
+        padding-left: 14px;
+        color: var(--dim);
+        font-size: 15px;
+      }
+      .why b {
+        display: block;
+        color: #fff;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 28px;
+        padding: 22px 0 40px;
+        color: var(--faint);
+        font-size: 14px;
+      }
+      footer a {
+        color: var(--dim);
+      }
+      @media (max-width: 820px) {
+        .cards,
+        .why {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 40px 0 24px;
+        }
+        table {
+          min-width: 0;
+          font-size: 13.5px;
+        }
+        th,
+        td {
+          padding: 9px 8px;
+        }
+        th {
+          font-size: 10.5px;
+          letter-spacing: 0.03em;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <img src="explorer/salt-mark.png" alt="salt" />
+        <span>on Neo4j</span>
+        <a class="src" href="https://github.com/brandonjcampbell/Salt/tree/main/neo4j">Source on GitHub</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="hero">
+        <div class="eyebrow">Declarative physics for accountable AI</div>
+        <h1>AI decisions you can trace back to the policy that applied at the time.</h1>
+        <p class="lede">
+          The language model translates a request into statements. A very small loop runs the policy's patterns and
+          implications until the graph settles. The answer comes back with its premises and its rule, committed to an
+          append-only record in Neo4j.
+        </p>
+        <a class="cta" href="demo/deid/salt-explainer.html">Open the explainer →</a>
+      </div>
+
+      <section aria-labelledby="see">
+        <h2 id="see">See it</h2>
+        <div class="cards">
+          <a class="card" href="demo/deid/salt-explainer.html">
+            <img src="docs/img/explainer-challenge.jpg" alt="An explainer slide comparing a likely answer with an auditable one" />
+            <div>
+              <b>The explainer</b>
+              <p>A live slide deck. Every slide makes statements and runs the runner in front of you.</p>
+              <span class="go">Open →</span>
+            </div>
+          </a>
+          <a class="card" href="demo/deid/policy-browser.html">
+            <img src="docs/img/policy-section.jpg" alt="The policy browser showing a section of the regulation beside its rules" />
+            <div>
+              <b>The policy browser</b>
+              <p>HIPAA Safe Harbor beside the salt that enforces it, clause by clause.</p>
+              <span class="go">Open →</span>
+            </div>
+          </a>
+          <a class="card" href="demo/deid/runs/compare-2026-12-06-merged.html">
+            <img src="docs/img/race-report.jpg" alt="The comparison report with each draft marked up" />
+            <div>
+              <b>The comparison report</b>
+              <p>Every setup on the same six drafts, each draft marked up, the physics drawn as a graph.</p>
+              <span class="go">Open →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="race">
+        <h2 id="race">The race</h2>
+        <div class="tablebox">
+          <table>
+            <thead>
+              <tr>
+                <th>Setup</th>
+                <th>Right / 90</th>
+                <th>False alarms</th>
+                <th>Quality</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>The model alone, whole policy in context</td>
+                <td>55</td>
+                <td>26</td>
+                <td>32</td>
+              </tr>
+              <tr>
+                <td>RAG</td>
+                <td>64</td>
+                <td>42</td>
+                <td>24</td>
+              </tr>
+              <tr>
+                <td>GraphRAG (neo4j-graphrag)</td>
+                <td>70</td>
+                <td>0</td>
+                <td>78</td>
+              </tr>
+              <tr class="salt">
+                <td>Salt</td>
+                <td>87</td>
+                <td>3</td>
+                <td>93</td>
+              </tr>
+              <tr class="best">
+                <td>GraphRAG (neo4j-graphrag) + Salt</td>
+                <td>87</td>
+                <td>2</td>
+                <td>94</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">
+          Six drafts, thirty known findings, three runs each, the same model (Claude Haiku) and the same prompt. The
+          question each time: can this go out under HIPAA Safe Harbor? Quality is hits minus false alarms, as a share of
+          what was expected. Run on 6 December 2026.
+        </p>
+      </section>
+
+      <section aria-labelledby="why">
+        <h2 id="why">Why Neo4j</h2>
+        <ul class="why">
+          <li>
+            <b>Aura is the record.</b>
+            The policy, the world facts and every published statement and firing live in one shared, ACID, append-only
+            graph. Why something was decided is a walk from the answer to its rule and its premises.
+          </li>
+          <li>
+            <b>A past decision keeps its policy.</b>
+            A change is a new statement that supersedes the old one, so an audit years later sees the policy as it
+            stood on the day.
+          </li>
+          <li>
+            <b>A rule is a Cypher match.</b>
+            Each pattern is a read-only Cypher query, kept beside the data it governs.
+          </li>
+          <li>
+            <b>Many runners, one graph.</b>
+            Clients settle locally in Neo4j Relate and publish to Aura in any order. Every sync is a union, so they
+            agree without a coordinator.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        These three pages are static and run in the browser. The review page, the Salt viewer, the support bots and the
+        room need the local stack; see the
+        <a href="https://github.com/brandonjcampbell/Salt/tree/main/neo4j#running-it-windows-powershell">README</a>.
+        Salt is by Brandon Campbell.
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,6 +1,6 @@
 # Salt on Neo4j
 
-**AI decisions you can audit against the policy in force when they were made.** Salt is declarative physics for
+**AI decisions you can trace back to the policy that applied at the time.** Salt is declarative physics for
 accountable AI: the language model translates a request into statements, and a very small loop runs the policy's
 patterns and implications until the graph settles. The answer comes back with its premises and its rule, committed
 to an append-only record in Neo4j.

@@ -5,6 +5,8 @@ accountable AI: the language model translates a request into statements, and a v
 patterns and implications until the graph settles. The answer comes back with its premises and its rule, committed
 to an append-only record in Neo4j.
 
+**See it live: [brandonjcampbell.github.io/Salt/neo4j](https://brandonjcampbell.github.io/Salt/neo4j/)** (the explainer, the policy browser and the comparison report, in the browser).
+
 ![The challenge: a likely answer, or an auditable one](docs/img/explainer-challenge.jpg)
 
 This folder is the Neo4j build of [Salt](../README.md): the same formalism as the single-file editor at the root of

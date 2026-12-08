@@ -1,8 +1,9 @@
 # Salt on Neo4j
 
-**Declarative physics for accountable AI.** The language model translates a request into statements. A very small
-loop runs the policy's patterns and implications until the graph settles. The answer comes back with its premises
-and its rule, committed to an append-only record in Neo4j.
+**AI decisions you can audit against the policy in force when they were made.** Salt is declarative physics for
+accountable AI: the language model translates a request into statements, and a very small loop runs the policy's
+patterns and implications until the graph settles. The answer comes back with its premises and its rule, committed
+to an append-only record in Neo4j.
 
 ![The challenge: a likely answer, or an auditable one](docs/img/explainer-challenge.jpg)
 
@@ -26,6 +27,22 @@ In the last lane, Neo4j's own GraphRAG pipeline retrieves and the model reports 
 **[More on the race →](docs/race.md)**
 
 ![The race, run in the explainer](docs/img/explainer-race.jpg)
+
+## Why Neo4j
+
+Salt alone and GraphRAG + Salt finish a point apart here. What Neo4j adds is mostly not in that table:
+
+- **Aura is the record.** The policy, the world facts and every published statement and firing live in one shared,
+  ACID, append-only graph. *Why was this decided* is a walk from the answer to its rule and its premises.
+- **A past decision keeps its policy.** A change is a new statement that supersedes the old one, so an audit years
+  later sees the policy as it stood on the day.
+- **A rule is a Cypher match.** Each pattern is a read-only Cypher query, kept beside the data it governs.
+- **Many runners, one graph.** Clients settle locally in Neo4j Relate and publish to Aura in any order. Every sync is
+  a union, so they agree without a coordinator.
+- **Retrieval for policies too large to read whole.** GraphRAG puts the relevant part of the policy in front of the
+  model and Salt still decides. This race does not test that scale.
+
+**[More on Relate, Aura and many runners →](docs/neo4j.md)**
 
 ## The components
 

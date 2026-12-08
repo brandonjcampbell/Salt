@@ -1,0 +1,36 @@
+{
+  "name": "neosalt",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "salt on Neo4j: an append-only, authored, typed-triple graph",
+  "scripts": {
+    "test": "node --test",
+    "play": "electron electron/main.mjs",
+    "server": "node server/game.mjs",
+    "reset": "node scripts/reset.mjs",
+    "explore": "node scripts/explore.mjs",
+    "formalism": "node scripts/formalism.mjs",
+    "evaluate": "node scripts/evaluate.mjs",
+    "explore:app": "electron electron/explore.mjs",
+    "review": "node scripts/review.mjs",
+    "desk": "node scripts/desk.mjs",
+    "desk:ingest": "node scripts/desk-ingest.mjs",
+    "desk:ui": "node scripts/desk-ui.mjs",
+    "deid:ui": "node scripts/deid-ui.mjs",
+    "deid:ingest": "node scripts/deid-ingest.mjs",
+    "deid:read": "node scripts/deid-read.mjs",
+    "deid:compare": "node scripts/deid-compare.mjs",
+    "deid:policy": "node scripts/deid-policy.mjs",
+    "policy": "node scripts/policy.mjs",
+    "policy:build": "node scripts/policy-build.mjs",
+    "policy:ingest": "node scripts/policy-ingest.mjs",
+    "policy:ui": "node scripts/policy-ui.mjs"
+  },
+  "dependencies": {
+    "@relate/relate": "^1.2.0"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}

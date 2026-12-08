@@ -1,0 +1,171 @@
+{
+ "Clause_A": {
+  "cfr": "164.514(b)(2)(i)(A)",
+  "guidance": [
+   "G3.8"
+  ],
+  "text": "Names"
+ },
+ "Clause_A_Derivative": {
+  "cfr": "164.514(b)(2)(i)(A)",
+  "guidance": [
+   "G3.2"
+  ],
+  "text": "Initials are a derivative of a name"
+ },
+ "Clause_B": {
+  "cfr": "164.514(b)(2)(i)(B)",
+  "guidance": [],
+  "text": "Geographic subdivisions smaller than a State"
+ },
+ "Clause_B_Zip": {
+  "cfr": "164.514(b)(2)(i)(B)(2)",
+  "guidance": [
+   "G3.1"
+  ],
+  "text": "ZIP3 whose unit has 20,000 or fewer people must be 000"
+ },
+ "Clause_B_ZipUnknown": {
+  "cfr": "164.514(b)(2)(i)(B)(1)",
+  "guidance": [
+   "G3.1"
+  ],
+  "text": "ZIP3 with no census population on record"
+ },
+ "Clause_C": {
+  "cfr": "164.514(b)(2)(i)(C)",
+  "guidance": [
+   "G3.3",
+   "G3.4"
+  ],
+  "text": "All elements of dates except year"
+ },
+ "Clause_C_Age": {
+  "cfr": "164.514(b)(2)(i)(C)",
+  "guidance": [
+   "G3.3"
+  ],
+  "text": "Ages over 89 must be aggregated to 90 or above"
+ },
+ "Clause_D": {
+  "cfr": "164.514(b)(2)(i)(D)",
+  "guidance": [],
+  "text": "Telephone numbers"
+ },
+ "Clause_E": {
+  "cfr": "164.514(b)(2)(i)(E)",
+  "guidance": [],
+  "text": "Fax numbers"
+ },
+ "Clause_F": {
+  "cfr": "164.514(b)(2)(i)(F)",
+  "guidance": [],
+  "text": "Electronic mail addresses"
+ },
+ "Clause_G": {
+  "cfr": "164.514(b)(2)(i)(G)",
+  "guidance": [],
+  "text": "Social security numbers"
+ },
+ "Clause_G_Derivative": {
+  "cfr": "164.514(b)(2)(i)(G)",
+  "guidance": [
+   "G3.2"
+  ],
+  "text": "Last four of an SSN is a derivative"
+ },
+ "Clause_H": {
+  "cfr": "164.514(b)(2)(i)(H)",
+  "guidance": [],
+  "text": "Medical record numbers"
+ },
+ "Clause_H_Derivative": {
+  "cfr": "164.514(b)(2)(i)(H)",
+  "guidance": [
+   "G3.2"
+  ],
+  "text": "Part of an MRN is a derivative"
+ },
+ "Clause_I": {
+  "cfr": "164.514(b)(2)(i)(I)",
+  "guidance": [],
+  "text": "Health plan beneficiary numbers"
+ },
+ "Clause_J": {
+  "cfr": "164.514(b)(2)(i)(J)",
+  "guidance": [],
+  "text": "Account numbers"
+ },
+ "Clause_K": {
+  "cfr": "164.514(b)(2)(i)(K)",
+  "guidance": [],
+  "text": "Certificate/license numbers"
+ },
+ "Clause_L": {
+  "cfr": "164.514(b)(2)(i)(L)",
+  "guidance": [],
+  "text": "Vehicle identifiers and serial numbers"
+ },
+ "Clause_M": {
+  "cfr": "164.514(b)(2)(i)(M)",
+  "guidance": [],
+  "text": "Device identifiers and serial numbers"
+ },
+ "Clause_N": {
+  "cfr": "164.514(b)(2)(i)(N)",
+  "guidance": [],
+  "text": "URLs"
+ },
+ "Clause_O": {
+  "cfr": "164.514(b)(2)(i)(O)",
+  "guidance": [],
+  "text": "IP addresses"
+ },
+ "Clause_P": {
+  "cfr": "164.514(b)(2)(i)(P)",
+  "guidance": [],
+  "text": "Biometric identifiers"
+ },
+ "Clause_Q": {
+  "cfr": "164.514(b)(2)(i)(Q)",
+  "guidance": [],
+  "text": "Full face photographs and comparable images"
+ },
+ "Clause_R": {
+  "cfr": "164.514(b)(2)(i)(R)",
+  "guidance": [
+   "G3.5"
+  ],
+  "text": "Any other unique identifying number, characteristic, or code"
+ },
+ "Clause_R_Code": {
+  "cfr": "164.514(b)(2)(i)(R)",
+  "guidance": [
+   "G2.9",
+   "G3.4"
+  ],
+  "text": "A code not assigned under 164.514(c)"
+ },
+ "Clause_ii": {
+  "cfr": "164.514(b)(2)(ii)",
+  "guidance": [
+   "G3.6",
+   "G3.7"
+  ],
+  "text": "Actual knowledge that the remainder could identify the individual"
+ },
+ "Clause_c1": {
+  "cfr": "164.514(c)(1)",
+  "guidance": [
+   "G2.9"
+  ],
+  "text": "A re-identification code may not be derived from information about the individual"
+ },
+ "Clause_c2": {
+  "cfr": "164.514(c)(2)",
+  "guidance": [
+   "G2.9"
+  ],
+  "text": "The code may not be used or disclosed for another purpose, nor the mechanism for re-identification disclosed"
+ }
+}

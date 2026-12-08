@@ -1,0 +1,108 @@
+{
+ "id": "deid-roster",
+ "name": "De-identification: the roster",
+ "category": "demo",
+ "description": "Who holds which role. Guidance 3.8: patient, relative, employer and household-member names must go; provider and workforce names need not.",
+ "dependsOn": [
+  "deid"
+ ],
+ "author": "roster",
+ "concepts": [],
+ "contexts": [],
+ "patterns": [],
+ "implications": [],
+ "seed": {
+  "concepts": [
+   {
+    "name": "Okafor",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Lindqvist",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Haruki",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Ramirez",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Delacroix",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Whitfield",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Nakamura",
+    "types": [
+     "Person"
+    ]
+   },
+   {
+    "name": "Osei",
+    "types": [
+     "Person"
+    ]
+   }
+  ],
+  "triples": [
+   [
+    "Okafor",
+    "HOLDS",
+    "Provider"
+   ],
+   [
+    "Lindqvist",
+    "HOLDS",
+    "Workforce"
+   ],
+   [
+    "Haruki",
+    "HOLDS",
+    "Provider"
+   ],
+   [
+    "Ramirez",
+    "HOLDS",
+    "Patient"
+   ],
+   [
+    "Delacroix",
+    "HOLDS",
+    "Patient"
+   ],
+   [
+    "Whitfield",
+    "HOLDS",
+    "Relative"
+   ],
+   [
+    "Nakamura",
+    "HOLDS",
+    "Employer"
+   ],
+   [
+    "Osei",
+    "HOLDS",
+    "HouseholdMember"
+   ]
+  ]
+ }
+}

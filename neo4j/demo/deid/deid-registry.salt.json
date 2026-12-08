@@ -1,0 +1,64 @@
+{
+ "id": "deid-registry",
+ "name": "De-identification: the registry",
+ "category": "demo",
+ "description": "Codes assigned under 164.514(c): not derived from PHI, mechanism not disclosed. Guidance 2.9, 3.4.",
+ "dependsOn": [
+  "deid"
+ ],
+ "author": "registry",
+ "concepts": [],
+ "contexts": [],
+ "patterns": [],
+ "implications": [],
+ "seed": {
+  "concepts": [
+   {
+    "name": "RID_7731",
+    "types": [
+     "Code"
+    ]
+   },
+   {
+    "name": "RID_7732",
+    "types": [
+     "Code"
+    ]
+   },
+   {
+    "name": "STUDY_44A",
+    "types": [
+     "Code"
+    ]
+   },
+   {
+    "name": "RID_1957R",
+    "types": [
+     "Code"
+    ]
+   }
+  ],
+  "triples": [
+   [
+    "RID_7731",
+    "IS",
+    "Exempt"
+   ],
+   [
+    "RID_7732",
+    "IS",
+    "Exempt"
+   ],
+   [
+    "RID_1957R",
+    "IS",
+    "Exempt"
+   ],
+   [
+    "RID_1957R",
+    "DERIVED_FROM",
+    "BirthYear"
+   ]
+  ]
+ }
+}

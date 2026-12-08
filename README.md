@@ -8,6 +8,13 @@ Open `index.html` in a browser. That's the whole install. The shell is VS Code's
 
 ![salt editor: the primitives tree, the rule graph, and a Cypher-style match bar](docs/salt-editor.png)
 
+## Salt on Neo4j
+
+**[`neo4j/`](neo4j/)** is the Neo4j build: the same formalism, ported to Node, kept in a local graph (Neo4j Relate)
+and published to a shared, append-only record in Neo4j Aura. It carries the HIPAA demonstrations: the Safe Harbor
+de-identification race (a language model translates; salt decides), the whole Privacy Rule as salt, an interactive
+explainer, and a policy browser. See [neo4j/README.md](neo4j/README.md).
+
 ## What it is
 
 salt is an experiment in building game logic as an ontology instead of as code. The entire state of a game — the board, the pieces, the history, the pending decisions — is a graph of typed triples (`subject → predicate → target`). The rules are *implications*: match a pattern of triples, materialize new triples. The engine runs match → fire → mutate → re-match until nothing changes.

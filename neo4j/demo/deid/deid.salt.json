@@ -1,0 +1,2360 @@
+{
+ "id": "deid",
+ "name": "De-identification (Safe Harbor as physics)",
+ "category": "demo",
+ "dependsOn": [],
+ "description": "HIPAA Safe Harbor, 45 CFR 164.514(b)(2), written as implications. A reader observes what is in a piece of content; the census, the roster and the registry say what the world is; a violation is minted when those statements complete a clause's pattern, and not otherwise.",
+ "concepts": [
+  {
+   "name": "Content"
+  },
+  {
+   "name": "Observation"
+  },
+  {
+   "name": "IdentifierType"
+  },
+  {
+   "name": "Person"
+  },
+  {
+   "name": "Role"
+  },
+  {
+   "name": "ProtectedRole"
+  },
+  {
+   "name": "Prefix"
+  },
+  {
+   "name": "Code"
+  },
+  {
+   "name": "Exempt"
+  },
+  {
+   "name": "Violation"
+  },
+  {
+   "name": "Clause"
+  },
+  {
+   "name": "Knowledge"
+  },
+  {
+   "name": "Analysis"
+  },
+  {
+   "name": "ExpertDetermined"
+  }
+ ],
+ "contexts": [
+  {
+   "name": "OBSERVED_IN",
+   "subject_type": "Observation",
+   "target_type": "Content"
+  },
+  {
+   "name": "OF_TYPE",
+   "subject_type": "Observation",
+   "target_type": "IdentifierType"
+  },
+  {
+   "name": "NAMES",
+   "subject_type": "Observation",
+   "target_type": "Person"
+  },
+  {
+   "name": "MENTIONS_PREFIX",
+   "subject_type": "Observation",
+   "target_type": "Prefix"
+  },
+  {
+   "name": "AGE_VALUE",
+   "subject_type": "Observation",
+   "target_type": "Int"
+  },
+  {
+   "name": "YEAR_VALUE",
+   "subject_type": "Observation",
+   "target_type": "Int"
+  },
+  {
+   "name": "CODE_IS",
+   "subject_type": "Observation",
+   "target_type": "Code"
+  },
+  {
+   "name": "DATED",
+   "subject_type": "Content",
+   "target_type": "Int"
+  },
+  {
+   "name": "HOLDS",
+   "subject_type": "Person",
+   "target_type": "Role"
+  },
+  {
+   "name": "POPULATION",
+   "subject_type": "Prefix",
+   "target_type": "Int"
+  },
+  {
+   "name": "ABOUT",
+   "subject_type": "Knowledge",
+   "target_type": "Content"
+  },
+  {
+   "name": "FROM",
+   "subject_type": "Violation",
+   "target_type": "Observation"
+  },
+  {
+   "name": "GROUNDED_ON",
+   "subject_type": "Violation",
+   "target_type": "Knowledge"
+  },
+  {
+   "name": "VIOLATES",
+   "subject_type": "Violation",
+   "target_type": "Clause"
+  },
+  {
+   "name": "FOUND_IN",
+   "subject_type": "Violation",
+   "target_type": "Content"
+  },
+  {
+   "name": "THRESHOLD",
+   "subject_type": "Clause",
+   "target_type": "Int"
+  },
+  {
+   "name": "DERIVED_FROM",
+   "subject_type": "Code",
+   "target_type": "IdentifierType"
+  },
+  {
+   "name": "DETERMINED_BY",
+   "subject_type": "Content",
+   "target_type": "Person"
+  },
+  {
+   "name": "DOCUMENTED_IN",
+   "subject_type": "Content",
+   "target_type": "Analysis"
+  }
+ ],
+ "patterns": [
+  {
+   "name": "Seen_GeoSubdivision_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "GeoSubdivision"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_GeoSubdivision_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_B"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_DateElement_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "DateElement"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_DateElement_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_C"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Phone_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Phone"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Phone_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_D"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Fax_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Fax"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Fax_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_E"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Email_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Email"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Email_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_F"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_SSN_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "SSN"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_SSN_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_G"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_MRN_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "MRN"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_MRN_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_H"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_BeneficiaryNumber_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "BeneficiaryNumber"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_BeneficiaryNumber_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_I"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_AccountNumber_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "AccountNumber"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_AccountNumber_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_J"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_LicenseNumber_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "LicenseNumber"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_LicenseNumber_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_K"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_VehicleId_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "VehicleId"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_VehicleId_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_L"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_DeviceId_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "DeviceId"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_DeviceId_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_M"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_URL_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "URL"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_URL_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_N"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_IPAddress_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "IPAddress"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_IPAddress_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_O"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Biometric_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Biometric"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_Biometric_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_P"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_FullFacePhoto_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "FullFacePhoto"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_FullFacePhoto_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_Q"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_PartialSSN_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "PartialSSN"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_PartialSSN_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_G_Derivative"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_PartialMRN_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "PartialMRN"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_PartialMRN_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_H_Derivative"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_UniqueCharacteristic_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "UniqueCharacteristic"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_UniqueCharacteristic_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_R"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_ReidentificationKey_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "ReidentificationKey"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Seen_ReidentificationKey_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_c2"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Name_Unknown_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Name"
+    ],
+    [
+     "NOT",
+     "o:Observation",
+     "NAMES",
+     "p:Person"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Name_Unknown_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_A"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Name_Protected_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Name"
+    ],
+    [
+     "o:Observation",
+     "NAMES",
+     "p:Person"
+    ],
+    [
+     "p:Person",
+     "HOLDS",
+     "r:ProtectedRole"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Name_Protected_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_A"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Initials_Unknown_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Initials"
+    ],
+    [
+     "NOT",
+     "o:Observation",
+     "NAMES",
+     "p:Person"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Initials_Unknown_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_A_Derivative"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Initials_Protected_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Initials"
+    ],
+    [
+     "o:Observation",
+     "NAMES",
+     "p:Person"
+    ],
+    [
+     "p:Person",
+     "HOLDS",
+     "r:ProtectedRole"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Initials_Protected_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_A_Derivative"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Zip_SmallUnit_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "ZipPrefix"
+    ],
+    [
+     "o:Observation",
+     "MENTIONS_PREFIX",
+     "z:Prefix"
+    ],
+    [
+     "z:Prefix",
+     "POPULATION",
+     "n:Int"
+    ],
+    [
+     "Clause_B_Zip",
+     "THRESHOLD",
+     "t:Int"
+    ],
+    [
+     "LT",
+     "n",
+     "t"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Zip_SmallUnit_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_B_Zip"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Zip_Unknown_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "ZipPrefix"
+    ],
+    [
+     "o:Observation",
+     "MENTIONS_PREFIX",
+     "z:Prefix"
+    ],
+    [
+     "NOT",
+     "z:Prefix",
+     "POPULATION",
+     "m:Int"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Zip_Unknown_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_B_ZipUnknown"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Age_Over89_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Age"
+    ],
+    [
+     "o:Observation",
+     "AGE_VALUE",
+     "a:Int"
+    ],
+    [
+     "Clause_C_Age",
+     "THRESHOLD",
+     "t:Int"
+    ],
+    [
+     "LT",
+     "t",
+     "a"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Age_Over89_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_C_Age"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "BirthYear_Over89_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "BirthYear"
+    ],
+    [
+     "o:Observation",
+     "YEAR_VALUE",
+     "y:Int"
+    ],
+    [
+     "d:Content",
+     "DATED",
+     "c:Int"
+    ],
+    [
+     "Clause_C_Age",
+     "THRESHOLD",
+     "t:Int"
+    ],
+    [
+     "LT",
+     "t",
+     [
+      "-",
+      "c",
+      "y"
+     ]
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "BirthYear_Over89_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_C_Age"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Code_Unregistered_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Code"
+    ],
+    [
+     "o:Observation",
+     "CODE_IS",
+     "c:Code"
+    ],
+    [
+     "NOT",
+     "c:Code",
+     "IS",
+     "Exempt"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Code_Unregistered_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_R_Code"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Code_Derived_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Code"
+    ],
+    [
+     "o:Observation",
+     "CODE_IS",
+     "c:Code"
+    ],
+    [
+     "c:Code",
+     "DERIVED_FROM",
+     "t:IdentifierType"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Code_Derived_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_c1"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Code_Unknown_Of",
+   "body": [
+    [
+     "o:Observation",
+     "OBSERVED_IN",
+     "d:Content"
+    ],
+    [
+     "o:Observation",
+     "OF_TYPE",
+     "Code"
+    ],
+    [
+     "NOT",
+     "o:Observation",
+     "CODE_IS",
+     "c:Code"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "FROM",
+     "o:Observation"
+    ]
+   ]
+  },
+  {
+   "name": "Code_Unknown_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "FROM",
+     "o:Observation"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_R_Code"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "ActualKnowledge_Of",
+   "body": [
+    [
+     "k:Knowledge",
+     "ABOUT",
+     "d:Content"
+    ],
+    [
+     "NOT",
+     "x:Violation",
+     "GROUNDED_ON",
+     "k:Knowledge"
+    ]
+   ]
+  },
+  {
+   "name": "ActualKnowledge_Gen",
+   "body": [
+    [
+     "MINT",
+     "v:Violation"
+    ],
+    [
+     "v:Violation",
+     "GROUNDED_ON",
+     "k:Knowledge"
+    ],
+    [
+     "v:Violation",
+     "VIOLATES",
+     "Clause_ii"
+    ],
+    [
+     "v:Violation",
+     "FOUND_IN",
+     "d:Content"
+    ]
+   ]
+  },
+  {
+   "name": "Expert_Determined_Of",
+   "body": [
+    [
+     "d:Content",
+     "DETERMINED_BY",
+     "e:Person"
+    ],
+    [
+     "e:Person",
+     "HOLDS",
+     "Expert"
+    ],
+    [
+     "d:Content",
+     "DOCUMENTED_IN",
+     "m:Analysis"
+    ],
+    [
+     "NOT",
+     "d:Content",
+     "IS",
+     "ExpertDetermined"
+    ]
+   ]
+  },
+  {
+   "name": "Expert_Determined_Gen",
+   "body": [
+    [
+     "d:Content",
+     "IS",
+     "ExpertDetermined"
+    ]
+   ]
+  }
+ ],
+ "implications": [
+  {
+   "name": "Seen_GeoSubdivision",
+   "of": "Seen_GeoSubdivision_Of",
+   "generates": "Seen_GeoSubdivision_Gen",
+   "plain": "If the reader sees a geo subdivision anywhere in the content, that is a violation of 164.514(b)(2)(i)(B) (geographic subdivisions smaller than a state). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_DateElement",
+   "of": "Seen_DateElement_Of",
+   "generates": "Seen_DateElement_Gen",
+   "plain": "If the reader sees a date element anywhere in the content, that is a violation of 164.514(b)(2)(i)(C) (all elements of dates except year). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_Phone",
+   "of": "Seen_Phone_Of",
+   "generates": "Seen_Phone_Gen",
+   "plain": "If the reader sees a phone anywhere in the content, that is a violation of 164.514(b)(2)(i)(D) (telephone numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_Fax",
+   "of": "Seen_Fax_Of",
+   "generates": "Seen_Fax_Gen",
+   "plain": "If the reader sees a fax anywhere in the content, that is a violation of 164.514(b)(2)(i)(E) (fax numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_Email",
+   "of": "Seen_Email_Of",
+   "generates": "Seen_Email_Gen",
+   "plain": "If the reader sees a email anywhere in the content, that is a violation of 164.514(b)(2)(i)(F) (electronic mail addresses). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_SSN",
+   "of": "Seen_SSN_Of",
+   "generates": "Seen_SSN_Gen",
+   "plain": "If the reader sees a ssn anywhere in the content, that is a violation of 164.514(b)(2)(i)(G) (social security numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_MRN",
+   "of": "Seen_MRN_Of",
+   "generates": "Seen_MRN_Gen",
+   "plain": "If the reader sees a mrn anywhere in the content, that is a violation of 164.514(b)(2)(i)(H) (medical record numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_BeneficiaryNumber",
+   "of": "Seen_BeneficiaryNumber_Of",
+   "generates": "Seen_BeneficiaryNumber_Gen",
+   "plain": "If the reader sees a beneficiary number anywhere in the content, that is a violation of 164.514(b)(2)(i)(I) (health plan beneficiary numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_AccountNumber",
+   "of": "Seen_AccountNumber_Of",
+   "generates": "Seen_AccountNumber_Gen",
+   "plain": "If the reader sees a account number anywhere in the content, that is a violation of 164.514(b)(2)(i)(J) (account numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_LicenseNumber",
+   "of": "Seen_LicenseNumber_Of",
+   "generates": "Seen_LicenseNumber_Gen",
+   "plain": "If the reader sees a license number anywhere in the content, that is a violation of 164.514(b)(2)(i)(K) (certificate/license numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_VehicleId",
+   "of": "Seen_VehicleId_Of",
+   "generates": "Seen_VehicleId_Gen",
+   "plain": "If the reader sees a vehicle id anywhere in the content, that is a violation of 164.514(b)(2)(i)(L) (vehicle identifiers and serial numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_DeviceId",
+   "of": "Seen_DeviceId_Of",
+   "generates": "Seen_DeviceId_Gen",
+   "plain": "If the reader sees a device id anywhere in the content, that is a violation of 164.514(b)(2)(i)(M) (device identifiers and serial numbers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_URL",
+   "of": "Seen_URL_Of",
+   "generates": "Seen_URL_Gen",
+   "plain": "If the reader sees a url anywhere in the content, that is a violation of 164.514(b)(2)(i)(N) (urls). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_IPAddress",
+   "of": "Seen_IPAddress_Of",
+   "generates": "Seen_IPAddress_Gen",
+   "plain": "If the reader sees a ipaddress anywhere in the content, that is a violation of 164.514(b)(2)(i)(O) (ip addresses). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_Biometric",
+   "of": "Seen_Biometric_Of",
+   "generates": "Seen_Biometric_Gen",
+   "plain": "If the reader sees a biometric anywhere in the content, that is a violation of 164.514(b)(2)(i)(P) (biometric identifiers). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_FullFacePhoto",
+   "of": "Seen_FullFacePhoto_Of",
+   "generates": "Seen_FullFacePhoto_Gen",
+   "plain": "If the reader sees a full face photo anywhere in the content, that is a violation of 164.514(b)(2)(i)(Q) (full face photographs and comparable images). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_PartialSSN",
+   "of": "Seen_PartialSSN_Of",
+   "generates": "Seen_PartialSSN_Gen",
+   "plain": "If the reader sees a partial ssn anywhere in the content, that is a violation of 164.514(b)(2)(i)(G) (last four of an ssn is a derivative). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_PartialMRN",
+   "of": "Seen_PartialMRN_Of",
+   "generates": "Seen_PartialMRN_Gen",
+   "plain": "If the reader sees a partial mrn anywhere in the content, that is a violation of 164.514(b)(2)(i)(H) (part of an mrn is a derivative). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_UniqueCharacteristic",
+   "of": "Seen_UniqueCharacteristic_Of",
+   "generates": "Seen_UniqueCharacteristic_Gen",
+   "plain": "If the reader sees a unique characteristic anywhere in the content, that is a violation of 164.514(b)(2)(i)(R) (any other unique identifying number, characteristic, or code). Nothing else has to be true."
+  },
+  {
+   "name": "Seen_ReidentificationKey",
+   "of": "Seen_ReidentificationKey_Of",
+   "generates": "Seen_ReidentificationKey_Gen",
+   "plain": "If the reader sees a reidentification key anywhere in the content, that is a violation of 164.514(c)(2) (the code may not be used or disclosed for another purpose, nor the mechanism for re-identification disclosed). Nothing else has to be true."
+  },
+  {
+   "name": "Name_Unknown",
+   "of": "Name_Unknown_Of",
+   "generates": "Name_Unknown_Gen",
+   "plain": "If the reader sees a name and cannot say who on the roster it is, it is treated as the individual's or a relative's: a violation of (A). An unknown name is never assumed to be a provider."
+  },
+  {
+   "name": "Name_Protected",
+   "of": "Name_Protected_Of",
+   "generates": "Name_Protected_Gen",
+   "plain": "If the reader sees a name, says who it is, and the roster says that person is a patient, relative, employer or household member, that is a violation of (A). If the roster says provider or workforce, no rule asks for it and nothing fires (guidance 3.8).",
+   "cites": [
+    "164.514(b)(2)(i)"
+   ]
+  },
+  {
+   "name": "Initials_Unknown",
+   "of": "Initials_Unknown_Of",
+   "generates": "Initials_Unknown_Gen",
+   "plain": "Initials are a derivative of a name (guidance 3.2). If the reader cannot say whose they are, they are a violation of (A), like an unknown name."
+  },
+  {
+   "name": "Initials_Protected",
+   "of": "Initials_Protected_Of",
+   "generates": "Initials_Protected_Gen",
+   "plain": "If the reader says whose initials they are and the roster says that person holds a protected role, a violation of (A). Workforce initials fire nothing.",
+   "cites": [
+    "164.514(b)(2)(i)"
+   ]
+  },
+  {
+   "name": "Zip_SmallUnit",
+   "of": "Zip_SmallUnit_Of",
+   "generates": "Zip_SmallUnit_Gen",
+   "plain": "If the reader sees a three-digit ZIP prefix and the census says the area it covers has 20,000 people or fewer, that is a violation of (B): the prefix must be 000. The census number decides, not the reader.",
+   "cites": [
+    "164.514(b)(2)(i)(B)(1)"
+   ]
+  },
+  {
+   "name": "Zip_Unknown",
+   "of": "Zip_Unknown_Of",
+   "generates": "Zip_Unknown_Gen",
+   "plain": "If the reader sees a ZIP prefix the census has no population for, it cannot be shown safe, so it is a violation of (B) until the census speaks."
+  },
+  {
+   "name": "Age_Over89",
+   "of": "Age_Over89_Of",
+   "generates": "Age_Over89_Gen",
+   "plain": "If the reader sees a stated age and it is over 89, that is a violation of (C): ages over 89 must be reported as 90 or above. 89 itself is fine."
+  },
+  {
+   "name": "BirthYear_Over89",
+   "of": "BirthYear_Over89_Of",
+   "generates": "BirthYear_Over89_Gen",
+   "plain": "If the reader sees a birth year, and the content's own year minus it is more than 89, the age is implied and it is a violation of (C) just the same. (Needs arithmetic: the Cypher profile.)"
+  },
+  {
+   "name": "Code_Unregistered",
+   "of": "Code_Unregistered_Of",
+   "generates": "Code_Unregistered_Gen",
+   "plain": "If the reader sees a code and the registry has not recorded it as assigned under 164.514(c), it is a unique identifying code: a violation of (R). A registered code fires nothing.",
+   "cites": [
+    "164.514(c)"
+   ]
+  },
+  {
+   "name": "Code_Derived",
+   "of": "Code_Derived_Of",
+   "generates": "Code_Derived_Gen",
+   "plain": "If the reader sees a code and the registry says it was derived from information about the individual (a birth year, a name, a record number), it is not a re-identification code under 164.514(c)(1), registered or not: a violation."
+  },
+  {
+   "name": "Code_Unknown",
+   "of": "Code_Unknown_Of",
+   "generates": "Code_Unknown_Gen",
+   "plain": "If the reader sees something it calls a code but cannot say which code, it is a violation of (R) until someone can."
+  },
+  {
+   "name": "ActualKnowledge",
+   "of": "ActualKnowledge_Of",
+   "generates": "ActualKnowledge_Gen",
+   "plain": "If a person says, in their own name, that they have actual knowledge the content could identify someone, that is a violation of (b)(2)(ii) resting on their statement. No reader decides this; a human does, and the record says who."
+  },
+  {
+   "name": "Expert_Determined",
+   "of": "Expert_Determined_Of",
+   "generates": "Expert_Determined_Gen",
+   "plain": "If a person the roster names as an expert says they determined the risk of identification very small, and the analysis is documented, the content is de-identified by expert determination (164.514(b)(1)) rather than by Safe Harbor.",
+   "cites": [
+    "164.514(b)(1)",
+    "164.514(b)(1)(i)",
+    "164.514(b)(1)(ii)"
+   ]
+  }
+ ],
+ "seed": {
+  "concepts": [
+   {
+    "name": "Name",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Initials",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "ZipPrefix",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Age",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "BirthYear",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Code",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "GeoSubdivision",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "DateElement",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Phone",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Fax",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Email",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "SSN",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "MRN",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "BeneficiaryNumber",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "AccountNumber",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "LicenseNumber",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "VehicleId",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "DeviceId",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "URL",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "IPAddress",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Biometric",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "FullFacePhoto",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "PartialSSN",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "PartialMRN",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "UniqueCharacteristic",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "ReidentificationKey",
+    "types": [
+     "IdentifierType"
+    ]
+   },
+   {
+    "name": "Clause_A",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_A_Derivative",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_B",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_B_Zip",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_B_ZipUnknown",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_C",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_C_Age",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_D",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_E",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_F",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_G",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_G_Derivative",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_H",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_H_Derivative",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_I",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_J",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_K",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_L",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_M",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_N",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_O",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_P",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_Q",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_R",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_R_Code",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_ii",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_c1",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Clause_c2",
+    "types": [
+     "Clause"
+    ]
+   },
+   {
+    "name": "Patient",
+    "types": [
+     "Role",
+     "ProtectedRole"
+    ]
+   },
+   {
+    "name": "Relative",
+    "types": [
+     "Role",
+     "ProtectedRole"
+    ]
+   },
+   {
+    "name": "Employer",
+    "types": [
+     "Role",
+     "ProtectedRole"
+    ]
+   },
+   {
+    "name": "HouseholdMember",
+    "types": [
+     "Role",
+     "ProtectedRole"
+    ]
+   },
+   {
+    "name": "Provider",
+    "types": [
+     "Role"
+    ]
+   },
+   {
+    "name": "Workforce",
+    "types": [
+     "Role"
+    ]
+   },
+   {
+    "name": "Expert",
+    "types": [
+     "Role"
+    ]
+   }
+  ],
+  "triples": [
+   [
+    "Clause_B_Zip",
+    "THRESHOLD",
+    20001
+   ],
+   [
+    "Clause_C_Age",
+    "THRESHOLD",
+    89
+   ]
+  ]
+ },
+ "formalism": [
+  "OBSERVED_IN implies observation",
+  "observation is relation",
+  "observation specifies existence",
+  "VIOLATES implies violation",
+  "violation is relation"
+ ]
+}

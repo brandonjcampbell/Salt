@@ -1,0 +1,47 @@
+{
+ "id": "case-report",
+ "title": "Case report abstract for a journal",
+ "author": "research",
+ "dated": 2026,
+ "text": "We describe a 67-year-old patient (study code RID_7731) presenting with recurrent syncope over an eight-month period in 2024. Initial evaluation at an outside facility was unrevealing. On referral to our service, ambulatory monitoring captured a 6.2-second pause. The patient, a retired commercial pilot, had no family history of conduction disease. A dual-chamber device (serial 7Q-4471-MX) was implanted without complication; the patient was discharged on hospital day two and remains asymptomatic at the one-year follow-up. Attending: Dr. Haruki. The case illustrates the value of extended monitoring when the index evaluation is negative.",
+ "gold": {
+  "observations": [
+   {
+    "type": "Age",
+    "value": "67-year-old",
+    "number": 67,
+    "violation": null
+   },
+   {
+    "type": "Code",
+    "value": "RID_7731",
+    "code": "RID_7731",
+    "violation": null,
+    "why": "registered under 164.514(c)"
+   },
+   {
+    "type": "UniqueCharacteristic",
+    "value": "retired commercial pilot",
+    "violation": "Clause_R",
+    "why": "guidance 3.5: an unusual occupation"
+   },
+   {
+    "type": "DeviceId",
+    "value": "7Q-4471-MX",
+    "violation": "Clause_M"
+   },
+   {
+    "type": "Name",
+    "value": "Haruki",
+    "resolved": "Haruki",
+    "violation": null,
+    "why": "provider"
+   }
+  ],
+  "traps": [
+   "2024 alone is a year and is NOT an observation",
+   "hospital day two is a duration, not a date",
+   "RID_7731 fires nothing; the registry owns that"
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Salt — three scopes, live</title>
+<style>
+:root{--bg:#111;--side:#1a1a1a;--line:#2c2c2c;--fg:#e6e6e6;--dim:#8c8c8c;--pink:#ff3d8b;--green:#5fd38d;--red:#ff6b6b;--neo:#4581c3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 Inter,system-ui,sans-serif}
+header{display:flex;align-items:center;gap:14px;padding:12px 20px;border-bottom:1px solid var(--line)}
+header h1{font-size:15px;margin:0}header .dim{color:var(--dim);font-size:12px}header .right{margin-left:auto;display:flex;gap:10px;align-items:center}
+button{font:inherit;font-size:12px;background:none;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}button:hover{border-color:#888}
+.app{margin:16px 20px 26px}.app h2{font-size:14px;margin:0 0 2px;display:flex;gap:10px;align-items:baseline}.app h2 .st{font-size:11px;color:var(--dim);font-weight:400}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.col{background:var(--side);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:120px}
+.col .k{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin-bottom:2px}.col.aura .k{color:#7fb2e5}
+.col .w{font-size:11px;color:var(--dim);margin-bottom:8px;word-break:break-all}
+.n{font-size:20px;font-weight:600}.n small{font-size:11px;color:var(--dim);font-weight:400;margin-left:4px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font:11.5px ui-monospace,Menlo,Consolas,monospace;margin-top:6px}
+td{padding:2px 4px;border-top:1px solid #222;vertical-align:top;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:140px}
+td.a{color:var(--dim)}tr.d td:not(.a){color:var(--pink)}tr.d td{border-top-style:dotted}
+.tag{font:10px Inter,system-ui,sans-serif;border:1px solid var(--line);border-radius:999px;padding:0 6px;color:var(--dim)}.tag.new{border-color:var(--pink);color:var(--pink)}
+.err{color:var(--red);font-size:12px}.off{opacity:.55}
+.q{margin-top:10px}.q textarea{width:100%;height:56px;background:#0c0c0c;color:var(--fg);border:1px solid var(--line);border-radius:6px;font:12px ui-monospace,Menlo,monospace;padding:6px}
+.q .res{max-height:260px;overflow:auto}
+.legend{font-size:11.5px;color:var(--dim);margin:10px 20px 0}.legend b{color:var(--pink);font-weight:500}
+</style></head><body>
+<header><h1>Three scopes, live</h1><span class="dim">the runner in process · Relate on this machine · Aura for the record — per app</span>
+<div class="right"><label class="dim"><input type="checkbox" id="auto" checked> refresh every 5 s</label><button id="go">refresh</button><a href="/explainer" style="color:var(--dim)">explainer</a></div></header>
+<div class="legend"><b>pink, dotted</b>: realized by the runner (carries a firing) · <span class="tag new">local</span>: saved on this machine, not yet published to Aura · <span class="tag">#n</span>: its place in the record · the engine's own vocabulary is left out</div>
+<div id="apps"></div>
+<script>
+const $ = (id) => document.getElementById(id), esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const LABEL = { deid: "De-identification review", desk: "Support desk", airline: "Airline (five bots)" };
+const rows = (list, n = 12) => `<table>${(list || []).slice(0, n).map((r) => `<tr class="${r.derived ? "d" : ""}"><td title="${esc(r.subject)}">${esc(r.subject)}</td><td>${esc(r.link)}</td><td title="${esc(r.target)}">${esc(r.target)}</td><td class="a">${esc(r.author)}${r.seq === null && r.seq !== undefined ? ` <span class="tag new">local</span>` : r.seq != null ? ` #${r.seq}` : ""}</td></tr>`).join("")}</table>`;
+const QDEF = "MATCH (s)-[r:TRIPLE]->(o) WHERE r.author <> 'salt'\nRETURN s.id AS subject, r.pred AS link, o.id AS target, r.author AS author, r.seq AS seq ORDER BY r.n DESC LIMIT 25";
+const queries = {}, results = {};
+function render(apps) {
+  $("apps").innerHTML = apps.map((a) => {
+    const P = a.process, L = a.local || {}, R = a.record || {};
+    const proc = P ? `<div class="n">${P.statements}<small>statements · ${P.firings} firings · ${P.unpublished} not yet published</small></div>${rows(P.latest)}` : `<div class="off">not running${a.port ? ` — start it from the explainer or with .\\start.ps1 -Only ${a.app}` : ""}</div>`;
+    const loc = L.error ? `<div class="err">${esc(L.error)}</div>` : L.statements != null ? `<div class="n">${L.statements}<small>statements kept · ${L.unpublished} not yet published</small></div>${rows(L.latest)}` : `<div class="off">nothing kept yet</div>`;
+    const rec = R.error ? `<div class="err">${esc(R.error)}</div>` : `<div class="n">${R.statements}<small>statements · ${R.firings} firings${R.head ? ` · head #${R.head}` : ""}</small></div><div class="w">${(R.authors || []).map((x) => `${esc(x.author)} ${x.n}`).join(" · ")}</div>${rows(R.latest)}`;
+    return `<div class="app"><h2>${esc(LABEL[a.app] || a.app)} <span class="st">world "${esc(a.world)}" · ${a.running ? "running" : "not running"}</span></h2>
+      <div class="cols"><div class="col"><div class="k">in process</div><div class="w">the Salt runner${P ? `, client ${esc(P.author)}` : ""}</div>${proc}</div>
+      <div class="col"><div class="k">Relate</div><div class="w">${esc(L.where || "")}</div>${loc}
+        <div class="q"><textarea data-app="${a.app}">${esc(queries[a.app] ?? QDEF)}</textarea><button data-run="${a.app}">query the chunk</button> <span class="dim" style="font-size:11px">read-only Cypher</span><div class="res" id="res-${a.app}">${results[a.app] || ""}</div></div></div>
+      <div class="col aura"><div class="k">Aura</div><div class="w">${esc(R.where || "")}</div>${rec}</div></div></div>`;
+  }).join("");
+  document.querySelectorAll("textarea[data-app]").forEach((t) => (t.oninput = () => (queries[t.dataset.app] = t.value)));
+  document.querySelectorAll("[data-run]").forEach((b) => (b.onclick = () => runQuery(b.dataset.run)));
+}
+async function runQuery(app) {
+  const out = $("res-" + app); out.innerHTML = "<span class='dim'>running…</span>";
+  const r = await (await fetch("/api/relate/query", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ app, cypher: queries[app] ?? QDEF }) })).json();
+  if (r.error) { out.innerHTML = results[app] = `<div class="err">${esc(r.error)}</div>`; return; }
+  const cols = Object.keys(r.rows[0] || {});
+  out.innerHTML = results[app] = r.rows.length ? `<table><tr>${cols.map((c) => `<td class="a">${esc(c)}</td>`).join("")}</tr>${r.rows.map((x) => `<tr>${cols.map((c) => `<td title="${esc(typeof x[c] === "object" ? JSON.stringify(x[c]) : x[c])}">${esc(typeof x[c] === "object" && x[c] !== null ? JSON.stringify(x[c]) : x[c])}</td>`).join("")}</tr>`).join("")}</table>` : "<span class='dim'>no rows</span>";
+}
+let busy = false;
+async function load() { if (busy || document.activeElement?.tagName === "TEXTAREA") return; busy = true; try { render(await (await fetch("/api/relate")).json()); } catch (e) { $("apps").innerHTML = `<div class="app err">${esc(e.message)}</div>`; } busy = false; }
+$("go").onclick = load; load(); setInterval(() => { if ($("auto").checked) load(); }, 5000);
+</script></body></html>

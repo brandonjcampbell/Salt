@@ -1,0 +1,152 @@
+{
+ "id": "deid-census",
+ "name": "De-identification: the census",
+ "category": "demo",
+ "description": "ZIP3 prefix populations: 2020 Census DHC, ZCTA counts summed by ZIP3. 164.514(b)(2)(i)(B)(1)-(2) turns on these.",
+ "dependsOn": [
+  "deid"
+ ],
+ "author": "census",
+ "concepts": [],
+ "contexts": [],
+ "patterns": [],
+ "implications": [],
+ "seed": {
+  "concepts": [
+   {
+    "name": "P036",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P059",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P063",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P102",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P203",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P556",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P692",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P790",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P821",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P878",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P841",
+    "types": [
+     "Prefix"
+    ]
+   },
+   {
+    "name": "P201",
+    "types": [
+     "Prefix"
+    ]
+   }
+  ],
+  "triples": [
+   [
+    "P036",
+    "POPULATION",
+    13153
+   ],
+   [
+    "P059",
+    "POPULATION",
+    3352
+   ],
+   [
+    "P063",
+    "POPULATION",
+    263260
+   ],
+   [
+    "P102",
+    "POPULATION",
+    15082
+   ],
+   [
+    "P203",
+    "POPULATION",
+    772
+   ],
+   [
+    "P556",
+    "POPULATION",
+    16415
+   ],
+   [
+    "P692",
+    "POPULATION",
+    8626
+   ],
+   [
+    "P790",
+    "POPULATION",
+    213990
+   ],
+   [
+    "P821",
+    "POPULATION",
+    392
+   ],
+   [
+    "P878",
+    "POPULATION",
+    17364
+   ],
+   [
+    "P841",
+    "POPULATION",
+    639653
+   ],
+   [
+    "P201",
+    "POPULATION",
+    1014526
+   ]
+  ]
+ }
+}

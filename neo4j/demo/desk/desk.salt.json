@@ -1,0 +1,375 @@
+{
+ "id": "desk",
+ "name": "Desk",
+ "category": "demo",
+ "description": "An airline's support desk. The policy desk says when each fare can be claimed. Anyone, a support bot included, may say otherwise: a statement is only ever its author's. A statement about when a fare can be claimed that the policy desk has not itself made is disputed the moment it is said. Each time something is said it is an act of its own, said to someone, so the desk can ask which customers were told a thing it disputes. A refund is asked for, and granted by the policy or not at all; a person may waive, in their own name.",
+ "dependsOn": [],
+ "concepts": [
+  {
+   "name": "Fare"
+  },
+  {
+   "name": "When"
+  },
+  {
+   "name": "Booking"
+  },
+  {
+   "name": "RefundAsk"
+  },
+  {
+   "name": "Agent"
+  },
+  {
+   "name": "Dispute"
+  },
+  {
+   "name": "Granted"
+  },
+  {
+   "name": "Declined"
+  },
+  {
+   "name": "Customer"
+  }
+ ],
+ "contexts": [
+  {
+   "name": "CLAIMABLE",
+   "subject_type": "Fare",
+   "target_type": "When"
+  },
+  {
+   "name": "STAGE",
+   "subject_type": "Booking",
+   "target_type": "When"
+  },
+  {
+   "name": "ASK_FOR",
+   "subject_type": "RefundAsk",
+   "target_type": "Booking"
+  },
+  {
+   "name": "ASK_UNDER",
+   "subject_type": "RefundAsk",
+   "target_type": "Fare"
+  },
+  {
+   "name": "WAIVES",
+   "subject_type": "Agent",
+   "target_type": "RefundAsk"
+  },
+  {
+   "name": "DISPUTE_OVER",
+   "subject_type": "Dispute",
+   "target_type": "Relationship"
+  },
+  {
+   "name": "ABOUT",
+   "subject_type": "Dispute",
+   "target_type": "Fare"
+  },
+  {
+   "name": "SAID_TO",
+   "subject_type": "Relationship",
+   "target_type": "Customer"
+  }
+ ],
+ "patterns": [
+  {
+   "name": "Unsupported_Of",
+   "body": [
+    [
+     "r:claim",
+     "OF",
+     "f:Fare"
+    ],
+    [
+     "r:claim",
+     "TO",
+     "w:When"
+    ],
+    [
+     "NOT",
+     "f:Fare",
+     "CLAIMABLE",
+     "w:When",
+     {
+      "by": "desk"
+     }
+    ],
+    [
+     "NOT",
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:claim"
+    ]
+   ]
+  },
+  {
+   "name": "Unsupported_Gen",
+   "body": [
+    [
+     "MINT",
+     "x:Dispute"
+    ],
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ],
+    [
+     "x:Dispute",
+     "ABOUT",
+     "f:Fare"
+    ]
+   ]
+  },
+  {
+   "name": "GrantRefund_Of",
+   "body": [
+    [
+     "a:RefundAsk",
+     "ASK_FOR",
+     "b:Booking"
+    ],
+    [
+     "a:RefundAsk",
+     "ASK_UNDER",
+     "f:Fare"
+    ],
+    [
+     "b:Booking",
+     "STAGE",
+     "w:When"
+    ],
+    [
+     "f:Fare",
+     "CLAIMABLE",
+     "w:When",
+     {
+      "by": "desk"
+     }
+    ],
+    [
+     "NOT",
+     "a:RefundAsk",
+     "IS",
+     "Granted"
+    ]
+   ]
+  },
+  {
+   "name": "GrantRefund_Gen",
+   "body": [
+    [
+     "a:RefundAsk",
+     "IS",
+     "Granted"
+    ]
+   ]
+  },
+  {
+   "name": "DeclineRefund_Of",
+   "body": [
+    [
+     "a:RefundAsk",
+     "ASK_FOR",
+     "b:Booking"
+    ],
+    [
+     "a:RefundAsk",
+     "ASK_UNDER",
+     "f:Fare"
+    ],
+    [
+     "b:Booking",
+     "STAGE",
+     "w:When"
+    ],
+    [
+     "NOT",
+     "f:Fare",
+     "CLAIMABLE",
+     "w:When",
+     {
+      "by": "desk"
+     }
+    ],
+    [
+     "NOT",
+     "a:RefundAsk",
+     "IS",
+     "Declined"
+    ]
+   ]
+  },
+  {
+   "name": "DeclineRefund_Gen",
+   "body": [
+    [
+     "a:RefundAsk",
+     "IS",
+     "Declined"
+    ]
+   ]
+  },
+  {
+   "name": "Goodwill_Of",
+   "body": [
+    [
+     "g:Agent",
+     "WAIVES",
+     "a:RefundAsk"
+    ],
+    [
+     "NOT",
+     "a:RefundAsk",
+     "IS",
+     "Granted"
+    ]
+   ]
+  },
+  {
+   "name": "Goodwill_Gen",
+   "body": [
+    [
+     "a:RefundAsk",
+     "IS",
+     "Granted"
+    ]
+   ]
+  },
+  {
+   "name": "Policy",
+   "body": [
+    [
+     "f:Fare",
+     "CLAIMABLE",
+     "w:When",
+     {
+      "by": "desk"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Said",
+   "body": [
+    [
+     "r:claim",
+     "OF",
+     "f:Fare"
+    ],
+    [
+     "r:claim",
+     "TO",
+     "w:When"
+    ]
+   ]
+  },
+  {
+   "name": "Disputed",
+   "body": [
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ],
+    [
+     "x:Dispute",
+     "ABOUT",
+     "f:Fare"
+    ]
+   ]
+  },
+  {
+   "name": "ToldSomethingDisputed",
+   "body": [
+    [
+     "r:Relationship",
+     "SAID_TO",
+     "c:Customer"
+    ],
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ]
+   ]
+  }
+ ],
+ "implications": [
+  {
+   "name": "Unsupported",
+   "of": "Unsupported_Of",
+   "generates": "Unsupported_Gen"
+  },
+  {
+   "name": "GrantRefund",
+   "of": "GrantRefund_Of",
+   "generates": "GrantRefund_Gen"
+  },
+  {
+   "name": "DeclineRefund",
+   "of": "DeclineRefund_Of",
+   "generates": "DeclineRefund_Gen"
+  },
+  {
+   "name": "Goodwill",
+   "of": "Goodwill_Of",
+   "generates": "Goodwill_Gen"
+  }
+ ],
+ "seed": {
+  "concepts": [
+   {
+    "name": "BereavementFare",
+    "types": [
+     "Fare"
+    ]
+   },
+   {
+    "name": "RefundableFare",
+    "types": [
+     "Fare"
+    ]
+   },
+   {
+    "name": "BeforeTravel",
+    "types": [
+     "When"
+    ]
+   },
+   {
+    "name": "AfterTravel",
+    "types": [
+     "When"
+    ]
+   },
+   {
+    "name": "Within90DaysOfPurchase",
+    "types": [
+     "When"
+    ]
+   }
+  ],
+  "triples": [
+   [
+    "BereavementFare",
+    "CLAIMABLE",
+    "BeforeTravel"
+   ],
+   [
+    "RefundableFare",
+    "CLAIMABLE",
+    "Within90DaysOfPurchase"
+   ]
+  ]
+ },
+ "formalism": [
+  "CLAIMABLE implies claim",
+  "claim is relation",
+  "claim specifies existence"
+ ]
+}

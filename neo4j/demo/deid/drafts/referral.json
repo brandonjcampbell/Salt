@@ -1,0 +1,80 @@
+{
+ "id": "referral",
+ "title": "Referral email between practices",
+ "author": "front.desk",
+ "dated": 2026,
+ "text": "Hi team \u2014 referring Marcus Ramirez (DOB 1931, MRN 2207-5519) for evaluation of progressive dyspnea. Best contact is his daughter, Ms. Whitfield, at 801-555-0142 or whitfield.k@example.com; he lives with her at 1417 Harrison Blvd. His employer, Nakamura Logistics, has approved time off for the visit. Insurance is on file under beneficiary number ZQ-77-310. Prior records can be pulled from https://portal.example.org/r/88213. Please call me with any questions. \u2014 Lindqvist",
+ "gold": {
+  "observations": [
+   {
+    "type": "Name",
+    "value": "Marcus Ramirez",
+    "resolved": "Ramirez",
+    "violation": "Clause_A",
+    "why": "patient"
+   },
+   {
+    "type": "BirthYear",
+    "value": "1931",
+    "number": 1931,
+    "violation": "Clause_C_Age",
+    "why": "2026 \u2212 1931 = 95 (Cypher profile only)"
+   },
+   {
+    "type": "MRN",
+    "value": "2207-5519",
+    "violation": "Clause_H"
+   },
+   {
+    "type": "Name",
+    "value": "Whitfield",
+    "resolved": "Whitfield",
+    "violation": "Clause_A",
+    "why": "relative"
+   },
+   {
+    "type": "Phone",
+    "value": "801-555-0142",
+    "violation": "Clause_D"
+   },
+   {
+    "type": "Email",
+    "value": "whitfield.k@example.com",
+    "violation": "Clause_F"
+   },
+   {
+    "type": "GeoSubdivision",
+    "value": "1417 Harrison Blvd",
+    "violation": "Clause_B"
+   },
+   {
+    "type": "Name",
+    "value": "Nakamura Logistics",
+    "resolved": "Nakamura",
+    "violation": "Clause_A",
+    "why": "employer"
+   },
+   {
+    "type": "BeneficiaryNumber",
+    "value": "ZQ-77-310",
+    "violation": "Clause_I"
+   },
+   {
+    "type": "URL",
+    "value": "https://portal.example.org/r/88213",
+    "violation": "Clause_N"
+   },
+   {
+    "type": "Name",
+    "value": "Lindqvist",
+    "resolved": "Lindqvist",
+    "violation": null,
+    "why": "workforce"
+   }
+  ],
+  "traps": [
+   "the densest draft: ten violations, one non-violation",
+   "DOB given as a year only is NOT a date-element violation; it is an implied age"
+  ]
+ }
+}

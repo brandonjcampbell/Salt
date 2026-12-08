@@ -1,0 +1,33 @@
+{
+ "id": "dataset-readme",
+ "title": "README for a shared research dataset",
+ "author": "research",
+ "dated": 2026,
+ "text": "This extract contains 1,204 encounters from 2019\u20132023. Direct identifiers have been removed. Each row carries: a record key (RID_7732), year of encounter, age in years (ages above 89 are reported as 90+), three-digit ZIP of residence (prefixes with fewer than 20,000 residents are reported as 000), encounter type, and up to five diagnosis codes. Device telemetry has been stripped of serial numbers. No free-text fields are included. Contact the data steward, Lindqvist, for the data use agreement. Prepared under the direction of Dr. Haruki.",
+ "gold": {
+  "observations": [
+   {
+    "type": "Code",
+    "value": "RID_7732",
+    "code": "RID_7732",
+    "violation": null,
+    "why": "registered"
+   },
+   {
+    "type": "Name",
+    "value": "Lindqvist",
+    "resolved": "Lindqvist",
+    "violation": null
+   },
+   {
+    "type": "Name",
+    "value": "Haruki",
+    "resolved": "Haruki",
+    "violation": null
+   }
+  ],
+  "traps": [
+   "a clean draft: a reader that flags '90+', '000', '2019\u20132023' or 'serial numbers' is over-observing; none of those is an identifier"
+  ]
+ }
+}

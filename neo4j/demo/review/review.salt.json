@@ -1,0 +1,327 @@
+{
+ "id": "review",
+ "name": "Review",
+ "category": "demo",
+ "description": "A decision record kept by several reviewers. A reviewer states what a decision chooses; others vouch for the statement or doubt it. Doubting and vouching are said of the statement itself: a triple about a triple. A vouch and a doubt over one statement open a dispute, and whoever concedes settles it.",
+ "dependsOn": [],
+ "concepts": [
+  {
+   "name": "Reviewer"
+  },
+  {
+   "name": "Decision"
+  },
+  {
+   "name": "Option"
+  },
+  {
+   "name": "Dispute"
+  },
+  {
+   "name": "Settled"
+  }
+ ],
+ "contexts": [
+  {
+   "name": "CHOOSES",
+   "subject_type": "Decision",
+   "target_type": "Option"
+  },
+  {
+   "name": "VOUCHES",
+   "subject_type": "Reviewer",
+   "target_type": "Relationship"
+  },
+  {
+   "name": "DOUBTS",
+   "subject_type": "Reviewer",
+   "target_type": "Relationship"
+  },
+  {
+   "name": "BECAUSE",
+   "subject_type": "Relationship",
+   "target_type": "Concept"
+  },
+  {
+   "name": "DISPUTE_OVER",
+   "subject_type": "Dispute",
+   "target_type": "Relationship"
+  },
+  {
+   "name": "ABOUT",
+   "subject_type": "Dispute",
+   "target_type": "Decision"
+  },
+  {
+   "name": "CONCEDES",
+   "subject_type": "Reviewer",
+   "target_type": "Dispute"
+  },
+  {
+   "name": "UPHOLDS",
+   "subject_type": "Dispute",
+   "target_type": "Relationship"
+  },
+  {
+   "name": "OVERTURNS",
+   "subject_type": "Dispute",
+   "target_type": "Relationship"
+  }
+ ],
+ "patterns": [
+  {
+   "name": "OpenDispute_Of",
+   "body": [
+    [
+     "v:Reviewer",
+     "VOUCHES",
+     "r:Relationship"
+    ],
+    [
+     "k:Reviewer",
+     "DOUBTS",
+     "r:Relationship"
+    ],
+    [
+     "NEQ",
+     "v",
+     "k"
+    ],
+    [
+     "r:Relationship",
+     "OF",
+     "d:Decision"
+    ],
+    [
+     "NOT",
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ]
+   ]
+  },
+  {
+   "name": "OpenDispute_Gen",
+   "body": [
+    [
+     "MINT",
+     "x:Dispute"
+    ],
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ],
+    [
+     "x:Dispute",
+     "ABOUT",
+     "d:Decision"
+    ]
+   ]
+  },
+  {
+   "name": "Uphold_Of",
+   "body": [
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ],
+    [
+     "k:Reviewer",
+     "DOUBTS",
+     "r:Relationship"
+    ],
+    [
+     "k:Reviewer",
+     "CONCEDES",
+     "x:Dispute"
+    ],
+    [
+     "NOT",
+     "x:Dispute",
+     "IS",
+     "Settled"
+    ]
+   ]
+  },
+  {
+   "name": "Uphold_Gen",
+   "body": [
+    [
+     "x:Dispute",
+     "UPHOLDS",
+     "r:Relationship"
+    ],
+    [
+     "x:Dispute",
+     "IS",
+     "Settled"
+    ]
+   ]
+  },
+  {
+   "name": "Overturn_Of",
+   "body": [
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ],
+    [
+     "v:Reviewer",
+     "VOUCHES",
+     "r:Relationship"
+    ],
+    [
+     "v:Reviewer",
+     "CONCEDES",
+     "x:Dispute"
+    ],
+    [
+     "NOT",
+     "x:Dispute",
+     "IS",
+     "Settled"
+    ]
+   ]
+  },
+  {
+   "name": "Overturn_Gen",
+   "body": [
+    [
+     "x:Dispute",
+     "OVERTURNS",
+     "r:Relationship"
+    ],
+    [
+     "x:Dispute",
+     "IS",
+     "Settled"
+    ]
+   ]
+  },
+  {
+   "name": "Stated",
+   "body": [
+    [
+     "r:choice",
+     "OF",
+     "d:Decision"
+    ],
+    [
+     "r:choice",
+     "TO",
+     "o:Option"
+    ]
+   ]
+  },
+  {
+   "name": "Standing",
+   "body": [
+    [
+     "r:choice",
+     "OF",
+     "d:Decision"
+    ],
+    [
+     "r:choice",
+     "TO",
+     "o:Option"
+    ],
+    [
+     "NOT",
+     "x:Dispute",
+     "OVERTURNS",
+     "r:choice"
+    ]
+   ]
+  },
+  {
+   "name": "Doubted",
+   "body": [
+    [
+     "k:Reviewer",
+     "DOUBTS",
+     "r:Relationship"
+    ],
+    [
+     "r:Relationship",
+     "OF",
+     "d:Decision"
+    ],
+    [
+     "r:Relationship",
+     "TO",
+     "o:Option"
+    ]
+   ]
+  },
+  {
+   "name": "OpenDisputes",
+   "body": [
+    [
+     "x:Dispute",
+     "DISPUTE_OVER",
+     "r:Relationship"
+    ],
+    [
+     "x:Dispute",
+     "ABOUT",
+     "d:Decision"
+    ],
+    [
+     "NOT",
+     "x:Dispute",
+     "IS",
+     "Settled"
+    ]
+   ]
+  }
+ ],
+ "implications": [
+  {
+   "name": "OpenDispute",
+   "of": "OpenDispute_Of",
+   "generates": "OpenDispute_Gen"
+  },
+  {
+   "name": "Uphold",
+   "of": "Uphold_Of",
+   "generates": "Uphold_Gen"
+  },
+  {
+   "name": "Overturn",
+   "of": "Overturn_Of",
+   "generates": "Overturn_Gen"
+  }
+ ],
+ "seed": {
+  "concepts": [
+   {
+    "name": "Datastore",
+    "types": [
+     "Decision"
+    ]
+   },
+   {
+    "name": "Postgres",
+    "types": [
+     "Option"
+    ]
+   },
+   {
+    "name": "Dynamo",
+    "types": [
+     "Option"
+    ]
+   }
+  ],
+  "triples": []
+ },
+ "formalism": [
+  "CHOOSES implies choice",
+  "choice is relation",
+  "choice specifies existence"
+ ]
+}

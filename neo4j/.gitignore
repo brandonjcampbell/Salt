@@ -1,0 +1,20 @@
+.env
+node_modules/
+*.rl
+chunks/
+.neosalt-server.json
+_update-and-play.cmd
+_new-game.cmd
+logs/
+.venv-graphrag/
+__pycache__/
+# HIPAA corpus: only raw/ is source; the rest is rebuilt by scripts/deid-corpus.py and the first ingest
+data/hipaa-corpus/text/
+data/hipaa-corpus/sections/
+data/hipaa-corpus/chunks/
+data/hipaa-corpus/graph/
+data/hipaa-corpus/vectors-*.json
+# the credentials file Aura hands you when an instance is created
+Neo4j-*-Created-*.txt
+# Relate chunks the demos keep on this machine
+data/chunks/

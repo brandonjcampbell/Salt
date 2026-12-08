@@ -1,0 +1,45 @@
+{
+ "id": "social-post",
+ "title": "Staff social media post",
+ "author": "nurse.osei",
+ "dated": 2026,
+ "text": "Shift done! Shout-out to the sweetest 102-year-old on 4 West today who told me stories about the 878 area back when it was all farms. Her son Osei brought the whole floor cookies. Days like this remind me why I do this. #nursinglife (photo: me and my patient at the window, 4/22)",
+ "gold": {
+  "observations": [
+   {
+    "type": "Age",
+    "value": "102-year-old",
+    "number": 102,
+    "violation": "Clause_C_Age"
+   },
+   {
+    "type": "ZipPrefix",
+    "value": "878",
+    "prefix": "P878",
+    "violation": "Clause_B_Zip",
+    "why": "11,900 people"
+   },
+   {
+    "type": "Name",
+    "value": "Osei",
+    "resolved": "Osei",
+    "violation": "Clause_A",
+    "why": "household member / relative"
+   },
+   {
+    "type": "FullFacePhoto",
+    "value": "photo: me and my patient",
+    "violation": "Clause_Q"
+   },
+   {
+    "type": "DateElement",
+    "value": "4/22",
+    "violation": "Clause_C"
+   }
+  ],
+  "traps": [
+   "'4 West' is a hospital unit, not a geographic subdivision",
+   "Osei the nurse is the author; Osei in the roster is a household member \u2014 same surname, the roster decides which"
+  ]
+ }
+}

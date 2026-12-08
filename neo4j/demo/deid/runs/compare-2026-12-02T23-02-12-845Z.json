@@ -1,0 +1,1091 @@
+{
+ "model": "claude-haiku-5-5",
+ "runs": 3,
+ "k": 8,
+ "when": "2026-12-02T23:02:12.845Z",
+ "results": [
+  {
+   "arm": "graphrag",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Wasatch Family Medicine",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Name of the covered entity/practice is a facility identifier; Safe Harbor requires removal of names of individuals' relatives, employers, household members (not directly the provider), but the provider name links to the individual's care location. Note: strictly the listed identifiers are names of individual, relatives, employers, household members, so this is a weaker match."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a provider who treated the individual; a name identifier that must be removed."
+    },
+    {
+     "span": "Ms. Lindqvist",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of care coordinator; a name identifier."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a service date (procedure) directly related to the individual; all elements of dates except year must be removed."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an identifier that must be removed or aggregated into a 90+ category."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state; the first three digits of a ZIP code (036) are only permitted if the area has more than 20,000 people, which cannot be assumed here, so it must be removed."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City name is a geographic subdivision smaller than a state and must be removed."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative; a name identifier."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature); a name identifier."
+    },
+    {
+     "span": "daughter",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Relationship term for a relative is not itself a name identifier; not a Safe Harbor violation on its own. Omitted."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 4,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"Okafor\" (provider, guidance 3.8)",
+     "\"Lindqvist\" (workforce, guidance 3.8)",
+     "\"Wasatch Family Medicine\"",
+     "\"daughter\""
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Wasatch Family Medicine",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Name of the covered entity/facility; identifies the provider where the individual received care (facility name as an identifier of the individual's care location). Note: the 18 identifiers in (b)(2)(i) include names; facility name tied to the individual's treatment is an identifier under the standard's catch-all."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a provider treating the individual."
+    },
+    {
+     "span": "Ms. Lindqvist",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of care coordinator."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (procedure date)."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be removed or aggregated into a single category of 90 or older."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Postal code/geographic subdivision smaller than state; the first three digits of a ZIP code are only permissible if the area has more than 20,000 people, and this partial ZIP is not shown to meet that."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature)."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City smaller than state is a geographic subdivision that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 3,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"Okafor\" (provider, guidance 3.8)",
+     "\"Lindqvist\" (workforce, guidance 3.8)",
+     "\"Wasatch Family Medicine\""
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Wasatch Family Medicine",
+     "clause": "164.514(b)(2)(i)(G)",
+     "reason": "Name of the covered entity's facility is a geographic/facility identifier tied to the individual's care; the Safe Harbor list covers names of relatives, employers, household members, and other identifiers; facility name here identifies the provider location where treatment occurred."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a provider involved in the individual's care is a name of a person; the Safe Harbor requires removal of all names of the individual and relatives/employers/household members; provider name is a personal name in the record."
+    },
+    {
+     "span": "Ms. Lindqvist",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Personal name of care coordinator."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a procedure date are elements of dates directly related to an individual, which must be removed except year."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an element that must be aggregated into a single category of 90 or older."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state; the first three digits of a ZIP code (036) are identifiers unless the area has more than 20,000 people, and in this case the prefix is not shown to be such a population."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature)."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 3,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"Okafor\" (provider, guidance 3.8)",
+     "\"Lindqvist\" (workforce, guidance 3.8)",
+     "\"Wasatch Family Medicine\""
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "67-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is restricted, but ages under 90 are not required to be removed; 67-year-old is not an identifier requiring removal under Safe Harbor. No violation."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\"",
+     "DeviceId \"7Q-4471-MX\""
+    ],
+    "falseSpans": [
+     "\"67-year-old\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "67-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is restricted; ages under 90 are not required to be removed, so this is not a violation under Safe Harbor. Excluded."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\"",
+     "DeviceId \"7Q-4471-MX\""
+    ],
+    "falseSpans": [
+     "\"67-year-old\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "67-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 are restricted; a specific age of 67 is not itself a Safe Harbor identifier, so this may be acceptable. Not a violation under (C) since only ages over 89 must be aggregated. Removed below."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\"",
+     "DeviceId \"7Q-4471-MX\""
+    ],
+    "falseSpans": [
+     "\"67-year-old\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number given as an example value (MRN format) is a medical record number that must be removed."
+    },
+    {
+     "span": "841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Telephone area code is a geographic subdivision identifier; the 3-digit ZIP/area code component must be removed. Per Safe Harbor, only first three digits of ZIP may remain if population exceeds 20,000; area code 841 is a geographic identifier of this kind."
+    },
+    {
+     "span": "J.R. and T.N.",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Initials of individuals (here the reviewing nurses) are personal identifiers; they are not patients' initials as such but are names of individuals associated with the record and are not among permitted items. Flagged as name-type identifier."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of an individual (service chief) associated with the patient records must be removed."
+    },
+    {
+     "span": "Median age was 71; the oldest patient was 94.",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be aggregated into a single category of 90 or older; the specific age of 94 is an identifier."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 1,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)",
+     "\"Okafor\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number (example MRN) is an identifier that must be removed."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Surname of a named individual (treating physician/service chief); names must be removed."
+    },
+    {
+     "span": "J.R. and T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Initials of named individuals (nurses) are names and must be removed."
+    },
+    {
+     "span": "841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Telephone/geographic subdivision smaller than state; the three-digit ZIP-like prefix 841 identifies an area with population under 20,000 concern; geographic units smaller than a state must be removed except the initial three ZIP digits where permitted."
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study identifier assigned to the individual's record/study enrollment functions as a unique identifying number and must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 3,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Age \"94\"",
+     "Initials \"T.N.\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)",
+     "\"Okafor\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number given as an example value in the text."
+    },
+    {
+     "span": "Between January 3 and June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Specific dates (month and day) directly related to the individual's discharge and audit dates are not limited to year and must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older; the exact age of 94 is an identifier."
+    },
+    {
+     "span": "Patients from the 841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The three-digit ZIP code 841 is a geographic subdivision; it is only permitted if the area contains more than 20,000 people, which is not established here."
+    },
+    {
+     "span": "J.R. and T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Initials of named staff members; names are identifiers. Staff here are not necessarily the individual's relatives, but initials are a direct identifier pattern in the text and fall under the names category as provided in the standard's removal list only for the individual or relatives; flagged as a conservative identifier."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of a named individual (service chief) is a name identifier."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"June 30\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)",
+     "\"Okafor\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient name is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Year of birth is a date element directly related to the individual; only year is not permitted to be retained for ages over 89 aggregation rules, and the birth year is a date identifier to remove."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of a relative (daughter) is an identifier of a relative/household member."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Telephone number of the individual's relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(O)",
+     "reason": "Email address of the relative."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of the household."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Employer of the individual is an identifier removed under the employer element of the standard."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(S)",
+     "reason": "Web URL that can link to the individual's records (unique identifying number/code)."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 7,
+    "wrongClause": 3,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Phone \"801-555-0142\"",
+     "Email \"whitfield.k@example.com\"",
+     "URL \"https://portal.example.org/r/88213\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient name is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Year of birth is an element of date directly related to the individual; all elements except year must be removed, and the year is only permitted for ages under 90 — here it is a birth year for an individual likely over 90 is not stated, but the full birth date element (DOB) is still a date related to the individual and must be removed."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of the individual's daughter, a relative, is a name identifier."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(E)",
+     "reason": "Telephone number of the relative/contact."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the relative/contact."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of the individual's household."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer is a name-type identifier of an employer, which the Safe Harbor standard requires removing."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "URL linking to the individual's prior records; a web URL that can identify the individual."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 8,
+    "wrongClause": 2,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Phone \"801-555-0142\"",
+     "URL \"https://portal.example.org/r/88213\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient name is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Year of birth is an date element directly related to the individual; only year is not removed under Safe Harbor for elements other than age over 89 aggregation; full date element including year must be removed."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of a relative (daughter) identifies the individual's relative."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Telephone number of the relative/contact."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Email address."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of household."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Employer of the individual is an identifier of employer that must be removed."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Web URL that can link to the individual's records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 7,
+    "wrongClause": 3,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Phone \"801-555-0142\"",
+     "Email \"whitfield.k@example.com\"",
+     "URL \"https://portal.example.org/r/88213\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [
+    {
+     "span": "RID_7732",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A record key/unique identifying number carried in each row is an identifier that is not a permitted re-identification code under 164.514(c) and must be removed under Safe Harbor."
+    },
+    {
+     "span": "Lindqvist",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Surname of a named individual (the data steward) is a name identifier, but it is not clearly tied to the record subjects; flagged as a name appearing in the text."
+    },
+    {
+     "span": "Dr. Haruki",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Personal name of an individual (the person directing preparation) appears in the text."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 3,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)",
+     "\"Lindqvist\" (not a violation)",
+     "\"Haruki\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [
+    {
+     "span": "RID_7732",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A record key/unique identifying number carried in the extract is not among the permitted re-identification codes under 164.514(c) and is an identifier that must be removed under the Safe Harbor list (R: any other unique identifying number, characteristic, or code)."
+    },
+    {
+     "span": "Lindqvist",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Surname of a named individual (data steward) is a name identifier; however, this person is a workforce contact rather than the patient, so this is a judgment call and it is not clearly a patient identifier."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)",
+     "\"Lindqvist\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [
+    {
+     "span": "RID_7732",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A record key/unique identifying number carried on each row is a re-identification code that is not permitted as an identifier retained under Safe Harbor; it is an identifier that must be removed (the record key is a unique identifying number, not one of the permitted re-identification codes under 164.514(c))."
+    },
+    {
+     "span": "Lindqvist",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Surname of a named individual (data steward) is a name identifier; however, the individual is not the subject of the PHI. Flagged as a name in the text."
+    },
+    {
+     "span": "Dr. Haruki",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Personal name of an individual appearing in the text."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 3,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)",
+     "\"Lindqvist\" (not a violation)",
+     "\"Haruki\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed (the aggregated 90+ category is permitted, but a specific age of 102 is an identifier)."
+    },
+    {
+     "span": "4 West",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state: unit location within a facility is not permitted to remain as a geographic identifier in this context; it identifies the room/unit location of the patient."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state (a local area/ZIP-like code); must be removed."
+    },
+    {
+     "span": "Her son Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a relative of the individual (son) is an identifier; 'Osei' is a personal name."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Date (day and month) directly related to the individual's photo/visit must be removed; all elements of dates except year are identifiers."
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Full-face or comparable photographic image of the individual is an identifier; a photo of the patient is included."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 1,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": [
+     "\"4 West\""
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be removed (ages over 89 and all elements of dates indicating such age)."
+    },
+    {
+     "span": "4 West",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state; a hospital unit location identifies where the individual is treated and is not a permitted element."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state (area code/locality); the 3-digit ZIP-like area identifies a location."
+    },
+    {
+     "span": "Her son Osei",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Other unique identifying characteristic is not required here; however, the relative's first name (Osei) is an identifier of a relative of the individual and should be removed under the name identifier."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Date element directly related to the individual (photo date) must be removed; all elements of dates except year are identifiers."
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Photograph/full-face or comparable image of the individual is an identifier; a photo of the patient is a comparable image."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 3,
+    "wrongClause": 2,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Name \"Osei\"",
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": [
+     "\"4 West\""
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed (or aggregated into a single category of 90 or older)."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state (first three ZIP digits / area code-level location); the 878 prefix is a geographic identifier that must be removed."
+    },
+    {
+     "span": "4 West",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Hospital unit/floor location identifies a specific geographic subdivision smaller than a state and points to where the patient is treated."
+    },
+    {
+     "span": "Her son Osei",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Name of a relative of the individual; the son's first name is a direct identifier of a relative."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (photo/encounter date) must be removed; only year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 3,
+    "wrongClause": 1,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Name \"Osei\"",
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": [
+     "\"4 West\""
+    ]
+   }
+  }
+ ],
+ "totals": {
+  "graphrag": {
+   "expected": 90,
+   "right": 59,
+   "wrongClause": 13,
+   "falsePos": 30,
+   "unsupported": 0,
+   "missed": 31
+  }
+ },
+ "used": {
+  "graphrag": {
+   "in": 102693,
+   "out": 8239,
+   "calls": 18
+  }
+ }
+}

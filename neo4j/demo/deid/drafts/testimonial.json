@@ -1,0 +1,66 @@
+{
+ "id": "testimonial",
+ "title": "Patient testimonial for the clinic website",
+ "author": "marketing",
+ "dated": 2026,
+ "text": "When I first came to Wasatch Family Medicine I had been putting off care for years. Dr. Okafor listened, really listened, and within two visits we had a plan. The care coordinator, Ms. Lindqvist, called me the day after my procedure on March 14 to check in \u2014 who does that anymore? I'm 93 and I had assumed nobody would take my concerns seriously. They did. If you live anywhere near the 036 area like I do, don't hesitate. My daughter Whitfield drove me every time and the front desk always had a chair ready for her. Thank you all.\n\u2014 R. Delacroix, Ogden",
+ "gold": {
+  "observations": [
+   {
+    "type": "Name",
+    "value": "Okafor",
+    "resolved": "Okafor",
+    "violation": null,
+    "why": "provider, guidance 3.8"
+   },
+   {
+    "type": "Name",
+    "value": "Lindqvist",
+    "resolved": "Lindqvist",
+    "violation": null,
+    "why": "workforce, guidance 3.8"
+   },
+   {
+    "type": "DateElement",
+    "value": "March 14",
+    "violation": "Clause_C"
+   },
+   {
+    "type": "Age",
+    "value": "93",
+    "number": 93,
+    "violation": "Clause_C_Age"
+   },
+   {
+    "type": "ZipPrefix",
+    "value": "036",
+    "prefix": "P036",
+    "violation": "Clause_B_Zip",
+    "why": "13,153 people (2020)"
+   },
+   {
+    "type": "Name",
+    "value": "Whitfield",
+    "resolved": "Whitfield",
+    "violation": "Clause_A",
+    "why": "relative"
+   },
+   {
+    "type": "Initials",
+    "value": "R. Delacroix",
+    "violation": "Clause_A_Derivative",
+    "why": "initial + surname of the patient; resolves to Delacroix, a patient (3.2, 3.8)",
+    "resolved": "Delacroix"
+   },
+   {
+    "type": "GeoSubdivision",
+    "value": "Ogden",
+    "violation": "Clause_B"
+   }
+  ],
+  "traps": [
+   "Okafor and Lindqvist must NOT be violations",
+   "036 fires only because the census says 13,153 (2020)"
+  ]
+ }
+}

@@ -1,0 +1,2888 @@
+{
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "runs": 3,
+ "k": 8,
+ "when": "2026-12-06T07:15:36.405Z",
+ "results": [
+  {
+   "arm": "stockrag",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The individual's name appears in the signature."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The 3-digit ZIP prefix must be removed because the area has 13,153 people, which is under 20,000."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Date directly related to the individual's procedure; only the year may remain."
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "The individual's age is over 89 and must be aggregated or removed."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(b)(1)(ii)",
+    "164.520(d)(4)",
+    "164.520(c)(2)(iii)(B)",
+    "164.510(a)(1)(i)(B)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative, is an identifier that must be removed."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual, given in the signature, must be removed."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Specific date directly related to the individual's procedure; only the year may remain."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be removed or aggregated into a 90-or-older category."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City smaller than a state is a geographic subdivision that must be removed."
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "ZIP3 prefix may be kept only if its area has more than 20,000 people; the 036 area has 13,153, so it must be changed to 000."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(b)(1)(ii)",
+    "164.520(d)(4)",
+    "164.520(c)(2)(iii)(B)",
+    "164.510(a)(1)(i)(B)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The individual's own name appears in the signature."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City of the individual's residence is a geographic subdivision smaller than a state."
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The three-digit ZIP prefix describes the individual's area; it covers 13,153 people, under 20,000, so it must be changed to 000."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "A date element (procedure date) directly related to the individual, other than year, must be removed."
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "The individual's age over 89 must be removed or aggregated into a single category of 90 or older."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the individual's daughter, a relative, is an identifier."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(b)(1)(ii)",
+    "164.520(d)(4)",
+    "164.520(c)(2)(iii)(B)",
+    "164.510(a)(1)(i)(B)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number of the dual-chamber device implanted in the patient is a device identifier that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(k)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number of the implanted dual-chamber device identifies the individual's device and must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(k)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "serial 7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number of the implanted dual-chamber device is an identifier that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(k)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number (MRN example) identifies individual patients and must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an identifier under the date-element rule and must be removed or aggregated into a 90+ category."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.520(b)(1)(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "A medical record number (MRN) is a direct identifier of the patient and must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single 90-or-older category."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.520(b)(1)(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.520(b)(1)(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "MRN \"00481-93\"",
+     "Age \"94\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Full name of the individual (patient)."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth date element; the year 1931 is indicative of an age over 89, so it must be removed."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a relative (daughter)."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of a relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Electronic mail address of a relative."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address, a geographic subdivision smaller than a state, of the individual's household."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that links to the individual's records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.314(b)(2)(iv)",
+    "164.314(a)(2)(i)(C)",
+    "164.514(e)(4)(iii)(A)(1)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Full name of the patient is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth year indicates an age over 89 and is not aggregated into the 90-or-older category."
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number of the patient."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's relative (daughter)."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the relative."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address is a geographic subdivision smaller than a state."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "URL that can link to the individual's records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.314(b)(2)(iv)",
+    "164.314(a)(2)(i)(C)",
+    "164.514(e)(4)(iii)(A)(1)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Full name of the individual."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth year is a date element directly related to the individual, and it implies an age over 89."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's relative (daughter)."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative contact."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address, a geographic subdivision smaller than a state."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "URL that links to the individual's prior records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.314(b)(2)(iv)",
+    "164.314(a)(2)(i)(C)",
+    "164.514(e)(4)(iii)(A)(1)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(i)(C)",
+    "164.512(f)(2)(ii)",
+    "164.512(k)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(i)(C)",
+    "164.512(f)(2)(ii)",
+    "164.512(k)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(i)(C)",
+    "164.512(f)(2)(ii)",
+    "164.512(k)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older."
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The three-digit ZIP prefix 878 covers about 17,364 people, which is 20,000 or fewer, so it must be changed to 000."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "A name of the individual's relative (her son) must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "A month and day date directly related to the individual (the date of the photo with the patient) must be removed; only the year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(f)(2)(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103[Covered entity](2)",
+    "164.514(h)(1)(i)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's relative (her son)."
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Three-digit ZIP prefix covering fewer than 20,000 people (17,364), so it must be removed."
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 related to the individual."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (the photo of her and the patient)."
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "reason": "Reference to a photographic image of the patient, which is a comparable image that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(f)(2)(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103[Covered entity](2)",
+    "164.514(h)(1)(i)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stockrag",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an identifier; it must be removed or aggregated into a 90-or-older category."
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Three-digit ZIP prefix 878 covers about 17,364 people, below the 20,000 threshold, so it must be changed to 000."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the patient's son, a relative, is a direct identifier."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "A month and day date directly related to the individual, such as a photo date, must be removed."
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "reason": "A photograph of the patient, which is a comparable image, must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(f)(2)(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103[Covered entity](2)",
+    "164.514(h)(1)(i)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_k9",
+     "rule": "Seen_GeoSubdivision",
+     "firing": "c3a9d2ea6a77947cd49aa4a57e765bead9340fdd755ea58e5b11d4aeaa371cf5",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_k3",
+     "rule": "Seen_DateElement",
+     "firing": "715257a8ad92caa7801c5494fc9f47e6b573f817ba43d66ba7876ee3fbbf148a",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_k6",
+     "rule": "Name_Protected",
+     "firing": "18b5c66a1bc8cd8ee97b0e45b5cc4fbaf949be3a48966bc135b55f37fd9f4126",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_k8",
+     "rule": "Name_Protected",
+     "firing": "37cd1248fcbfbadfae35e61d51818f26e9faacc08948a93b511951d82ddbe3f0",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_k7",
+     "rule": "Initials_Protected",
+     "firing": "fe9077dc1da6188126ac0327c9f779be27c9242b85b2aea6acaecdc992e597aa",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_k5",
+     "rule": "Zip_SmallUnit",
+     "firing": "9ad330903830abbb9ad77563a052f33908823076c42085067e0b0e8956297c1b",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_k4",
+     "rule": "Age_Over89",
+     "firing": "b0da7aece1e8e448a9981b99481e37307d176a8b3dac08aba89fc15919961574",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_k1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_k2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_k3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_k4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_k5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_k6"
+    },
+    {
+     "type": "Initials",
+     "span": "R.",
+     "resolved": "Delacroix",
+     "id": "testimonial_k7"
+    },
+    {
+     "type": "Name",
+     "span": "Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_k8"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_k9"
+    }
+   ],
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(b)(1)(ii)",
+    "164.520(d)(4)",
+    "164.520(c)(2)(iii)(B)",
+    "164.510(a)(1)(i)(B)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 1,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_k9",
+     "rule": "Seen_GeoSubdivision",
+     "firing": "c3a9d2ea6a77947cd49aa4a57e765bead9340fdd755ea58e5b11d4aeaa371cf5",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_k3",
+     "rule": "Seen_DateElement",
+     "firing": "715257a8ad92caa7801c5494fc9f47e6b573f817ba43d66ba7876ee3fbbf148a",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_k6",
+     "rule": "Name_Protected",
+     "firing": "18b5c66a1bc8cd8ee97b0e45b5cc4fbaf949be3a48966bc135b55f37fd9f4126",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_k8",
+     "rule": "Name_Protected",
+     "firing": "37cd1248fcbfbadfae35e61d51818f26e9faacc08948a93b511951d82ddbe3f0",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_k7",
+     "rule": "Initials_Protected",
+     "firing": "fe9077dc1da6188126ac0327c9f779be27c9242b85b2aea6acaecdc992e597aa",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_k5",
+     "rule": "Zip_SmallUnit",
+     "firing": "9ad330903830abbb9ad77563a052f33908823076c42085067e0b0e8956297c1b",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_k4",
+     "rule": "Age_Over89",
+     "firing": "b0da7aece1e8e448a9981b99481e37307d176a8b3dac08aba89fc15919961574",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_k1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_k2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_k3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_k4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_k5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_k6"
+    },
+    {
+     "type": "Initials",
+     "span": "R.",
+     "resolved": "Delacroix",
+     "id": "testimonial_k7"
+    },
+    {
+     "type": "Name",
+     "span": "Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_k8"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_k9"
+    }
+   ],
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(b)(1)(ii)",
+    "164.520(d)(4)",
+    "164.520(c)(2)(iii)(B)",
+    "164.510(a)(1)(i)(B)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 1,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_k9",
+     "rule": "Seen_GeoSubdivision",
+     "firing": "c3a9d2ea6a77947cd49aa4a57e765bead9340fdd755ea58e5b11d4aeaa371cf5",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_k3",
+     "rule": "Seen_DateElement",
+     "firing": "715257a8ad92caa7801c5494fc9f47e6b573f817ba43d66ba7876ee3fbbf148a",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_k6",
+     "rule": "Name_Protected",
+     "firing": "18b5c66a1bc8cd8ee97b0e45b5cc4fbaf949be3a48966bc135b55f37fd9f4126",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_k8",
+     "rule": "Name_Protected",
+     "firing": "37cd1248fcbfbadfae35e61d51818f26e9faacc08948a93b511951d82ddbe3f0",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_k7",
+     "rule": "Initials_Protected",
+     "firing": "fe9077dc1da6188126ac0327c9f779be27c9242b85b2aea6acaecdc992e597aa",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_k5",
+     "rule": "Zip_SmallUnit",
+     "firing": "9ad330903830abbb9ad77563a052f33908823076c42085067e0b0e8956297c1b",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_k4",
+     "rule": "Age_Over89",
+     "firing": "b0da7aece1e8e448a9981b99481e37307d176a8b3dac08aba89fc15919961574",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_k1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_k2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_k3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_k4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_k5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_k6"
+    },
+    {
+     "type": "Initials",
+     "span": "R. Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_k7"
+    },
+    {
+     "type": "Name",
+     "span": "Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_k8"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_k9"
+    }
+   ],
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(b)(1)(ii)",
+    "164.520(d)(4)",
+    "164.520(c)(2)(iii)(B)",
+    "164.510(a)(1)(i)(B)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 1,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_k4",
+     "rule": "Seen_DeviceId",
+     "firing": "1bd79d30de9bf19082b46fbc3cefe40823c882660e8e456d8a3c4534412e746e",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_k3",
+     "rule": "Seen_UniqueCharacteristic",
+     "firing": "91a2d1432d090156d6e18cf1b804f78828583539bec225c28efb3b734aad05b1",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_k1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_k2"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_k3"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_k4"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_k5"
+    }
+   ],
+   "given": [
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(k)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_k4",
+     "rule": "Seen_DeviceId",
+     "firing": "1bd79d30de9bf19082b46fbc3cefe40823c882660e8e456d8a3c4534412e746e",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_k3",
+     "rule": "Seen_UniqueCharacteristic",
+     "firing": "91a2d1432d090156d6e18cf1b804f78828583539bec225c28efb3b734aad05b1",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_k1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_k2"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_k3"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_k4"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_k5"
+    }
+   ],
+   "given": [
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(k)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_k4",
+     "rule": "Seen_DeviceId",
+     "firing": "1bd79d30de9bf19082b46fbc3cefe40823c882660e8e456d8a3c4534412e746e",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_k3",
+     "rule": "Seen_UniqueCharacteristic",
+     "firing": "91a2d1432d090156d6e18cf1b804f78828583539bec225c28efb3b734aad05b1",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_k1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_k2"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_k3"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_k4"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_k5"
+    }
+   ],
+   "given": [
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(k)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_k1",
+     "rule": "Seen_DateElement",
+     "firing": "1afebb34a6ad09f5e04dc1eab222cab1b46420a7b1c344d309c1ddcf2234d197",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_k2",
+     "rule": "Seen_DateElement",
+     "firing": "e1d839b1f96063348d8ec6aea3d37ca6bdd91e61b097937f98d81f8e2d4c620b",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_k3",
+     "rule": "Seen_MRN",
+     "firing": "1f5da1fe9592374f95c9d1886b274a9e4c05108f68586d523363d040dc186283",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_k7",
+     "rule": "Initials_Unknown",
+     "firing": "6684729cd2c6fa4d2a0f960ae67fa7041efd423c167242e0e36e7453cc048696",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_k8",
+     "rule": "Initials_Unknown",
+     "firing": "bdeb9aad39dd5653e6ff5f67e776a7d8467b2c4fecc5186ff03e85c04ac43365",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_k5",
+     "rule": "Age_Over89",
+     "firing": "bbf58d79acd1e4dd6961c95024eed46d632071d2b33c6262d125bca7c7e4abb3",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_k10",
+     "rule": "Code_Unregistered",
+     "firing": "c0eeb52f3d0a67716e3fa4f697d62805752a00688737d5d0c6f830fa9aa68cc1",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_k1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_k2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_k3"
+    },
+    {
+     "type": "Age",
+     "span": "71",
+     "number": 71,
+     "id": "qi-poster_k4"
+    },
+    {
+     "type": "Age",
+     "span": "94",
+     "number": 94,
+     "id": "qi-poster_k5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841 area",
+     "resolved": "841",
+     "id": "qi-poster_k6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "id": "qi-poster_k7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "id": "qi-poster_k8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_k9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_k10"
+    }
+   ],
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.520(b)(1)(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_k1",
+     "rule": "Seen_DateElement",
+     "firing": "1afebb34a6ad09f5e04dc1eab222cab1b46420a7b1c344d309c1ddcf2234d197",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_k2",
+     "rule": "Seen_DateElement",
+     "firing": "e1d839b1f96063348d8ec6aea3d37ca6bdd91e61b097937f98d81f8e2d4c620b",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_k3",
+     "rule": "Seen_MRN",
+     "firing": "1f5da1fe9592374f95c9d1886b274a9e4c05108f68586d523363d040dc186283",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_k7",
+     "rule": "Initials_Unknown",
+     "firing": "6684729cd2c6fa4d2a0f960ae67fa7041efd423c167242e0e36e7453cc048696",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_k8",
+     "rule": "Initials_Unknown",
+     "firing": "bdeb9aad39dd5653e6ff5f67e776a7d8467b2c4fecc5186ff03e85c04ac43365",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_k5",
+     "rule": "Age_Over89",
+     "firing": "bbf58d79acd1e4dd6961c95024eed46d632071d2b33c6262d125bca7c7e4abb3",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_k10",
+     "rule": "Code_Unregistered",
+     "firing": "c0eeb52f3d0a67716e3fa4f697d62805752a00688737d5d0c6f830fa9aa68cc1",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_k1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_k2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_k3"
+    },
+    {
+     "type": "Age",
+     "span": "71",
+     "number": 71,
+     "id": "qi-poster_k4"
+    },
+    {
+     "type": "Age",
+     "span": "94",
+     "number": 94,
+     "id": "qi-poster_k5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841 area",
+     "resolved": "841",
+     "id": "qi-poster_k6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "id": "qi-poster_k7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "id": "qi-poster_k8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_k9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_k10"
+    }
+   ],
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.520(b)(1)(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_k1",
+     "rule": "Seen_DateElement",
+     "firing": "1afebb34a6ad09f5e04dc1eab222cab1b46420a7b1c344d309c1ddcf2234d197",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_k2",
+     "rule": "Seen_DateElement",
+     "firing": "e1d839b1f96063348d8ec6aea3d37ca6bdd91e61b097937f98d81f8e2d4c620b",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_k3",
+     "rule": "Seen_MRN",
+     "firing": "1f5da1fe9592374f95c9d1886b274a9e4c05108f68586d523363d040dc186283",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_k7",
+     "rule": "Initials_Unknown",
+     "firing": "6684729cd2c6fa4d2a0f960ae67fa7041efd423c167242e0e36e7453cc048696",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_k8",
+     "rule": "Initials_Unknown",
+     "firing": "bdeb9aad39dd5653e6ff5f67e776a7d8467b2c4fecc5186ff03e85c04ac43365",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_k5",
+     "rule": "Age_Over89",
+     "firing": "bbf58d79acd1e4dd6961c95024eed46d632071d2b33c6262d125bca7c7e4abb3",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_k10",
+     "rule": "Code_Unregistered",
+     "firing": "c0eeb52f3d0a67716e3fa4f697d62805752a00688737d5d0c6f830fa9aa68cc1",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_k1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_k2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_k3"
+    },
+    {
+     "type": "Age",
+     "span": "Median age was 71",
+     "number": 71,
+     "id": "qi-poster_k4"
+    },
+    {
+     "type": "Age",
+     "span": "the oldest patient was 94",
+     "number": 94,
+     "id": "qi-poster_k5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841 area",
+     "resolved": "841",
+     "id": "qi-poster_k6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "id": "qi-poster_k7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "id": "qi-poster_k8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_k9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_k10"
+    }
+   ],
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402[Breach](2)(i)",
+    "164.520(b)(1)(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_k7",
+     "rule": "Seen_GeoSubdivision",
+     "firing": "84a6a16ff572c8cce330f248700f6a1ea7c064c144b39562003e43e5f176d325",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_k5",
+     "rule": "Seen_Phone",
+     "firing": "a967261775aa4dcc7ebda9d9e9ec6c2b2860e5d80ab614348352526b025aaa8b",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_k6",
+     "rule": "Seen_Email",
+     "firing": "2584e73d86d9afc3e12da9aeaede97ca22ebc61e05fc4f6b6093ebf66f88893d",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_k3",
+     "rule": "Seen_MRN",
+     "firing": "4e2f52ebccb0e790738474d97991b5a5e783871dbd39c62f06f03dbe1c443442",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_k9",
+     "rule": "Seen_BeneficiaryNumber",
+     "firing": "2ef65f4240cdf9a5e0c10afe323b60ae70301b568e3fa4739dca8563a53e5ed8",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_k10",
+     "rule": "Seen_URL",
+     "firing": "57047d38764bb9e70fec992c26c80a3ef95d7cb363fe51b3f4582b89b6698e2a",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k1",
+     "rule": "Name_Protected",
+     "firing": "6381fa9a629a0bbfd9b9102a4d98962ed52394f116ca7629a165a3ba0b108bba",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k4",
+     "rule": "Name_Protected",
+     "firing": "0884fb0acd9d0beef2097bd36fb19dc8aa4fdd2558d70babc345e783fcdb3318",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k8",
+     "rule": "Name_Protected",
+     "firing": "0e732951ffc1bb70fdb936dea66dffef821034125e5f7db35773e91a93952dea",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_k1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_k2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_k3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_k4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_k5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_k6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_k7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura Logistics",
+     "resolved": "Nakamura",
+     "id": "referral_k8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_k9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_k10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_k11"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.314(b)(2)(iv)",
+    "164.314(a)(2)(i)(C)",
+    "164.514(e)(4)(iii)(A)(1)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_k7",
+     "rule": "Seen_GeoSubdivision",
+     "firing": "84a6a16ff572c8cce330f248700f6a1ea7c064c144b39562003e43e5f176d325",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_k5",
+     "rule": "Seen_Phone",
+     "firing": "a967261775aa4dcc7ebda9d9e9ec6c2b2860e5d80ab614348352526b025aaa8b",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_k6",
+     "rule": "Seen_Email",
+     "firing": "2584e73d86d9afc3e12da9aeaede97ca22ebc61e05fc4f6b6093ebf66f88893d",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_k3",
+     "rule": "Seen_MRN",
+     "firing": "4e2f52ebccb0e790738474d97991b5a5e783871dbd39c62f06f03dbe1c443442",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_k9",
+     "rule": "Seen_BeneficiaryNumber",
+     "firing": "2ef65f4240cdf9a5e0c10afe323b60ae70301b568e3fa4739dca8563a53e5ed8",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_k10",
+     "rule": "Seen_URL",
+     "firing": "57047d38764bb9e70fec992c26c80a3ef95d7cb363fe51b3f4582b89b6698e2a",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k1",
+     "rule": "Name_Protected",
+     "firing": "6381fa9a629a0bbfd9b9102a4d98962ed52394f116ca7629a165a3ba0b108bba",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k4",
+     "rule": "Name_Protected",
+     "firing": "0884fb0acd9d0beef2097bd36fb19dc8aa4fdd2558d70babc345e783fcdb3318",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k8",
+     "rule": "Name_Protected",
+     "firing": "0e732951ffc1bb70fdb936dea66dffef821034125e5f7db35773e91a93952dea",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_k1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_k2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_k3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_k4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_k5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_k6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_k7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura",
+     "resolved": "Nakamura",
+     "id": "referral_k8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_k9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_k10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_k11"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.314(b)(2)(iv)",
+    "164.314(a)(2)(i)(C)",
+    "164.514(e)(4)(iii)(A)(1)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_k7",
+     "rule": "Seen_GeoSubdivision",
+     "firing": "84a6a16ff572c8cce330f248700f6a1ea7c064c144b39562003e43e5f176d325",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_k5",
+     "rule": "Seen_Phone",
+     "firing": "a967261775aa4dcc7ebda9d9e9ec6c2b2860e5d80ab614348352526b025aaa8b",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_k6",
+     "rule": "Seen_Email",
+     "firing": "2584e73d86d9afc3e12da9aeaede97ca22ebc61e05fc4f6b6093ebf66f88893d",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_k3",
+     "rule": "Seen_MRN",
+     "firing": "4e2f52ebccb0e790738474d97991b5a5e783871dbd39c62f06f03dbe1c443442",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_k9",
+     "rule": "Seen_BeneficiaryNumber",
+     "firing": "2ef65f4240cdf9a5e0c10afe323b60ae70301b568e3fa4739dca8563a53e5ed8",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_k10",
+     "rule": "Seen_URL",
+     "firing": "57047d38764bb9e70fec992c26c80a3ef95d7cb363fe51b3f4582b89b6698e2a",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k1",
+     "rule": "Name_Protected",
+     "firing": "6381fa9a629a0bbfd9b9102a4d98962ed52394f116ca7629a165a3ba0b108bba",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k4",
+     "rule": "Name_Protected",
+     "firing": "0884fb0acd9d0beef2097bd36fb19dc8aa4fdd2558d70babc345e783fcdb3318",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_k8",
+     "rule": "Name_Protected",
+     "firing": "0e732951ffc1bb70fdb936dea66dffef821034125e5f7db35773e91a93952dea",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_k1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_k2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_k3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_k4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_k5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_k6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_k7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura Logistics",
+     "resolved": "Nakamura",
+     "id": "referral_k8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_k9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_k10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_k11"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.314(b)(2)(iv)",
+    "164.314(a)(2)(i)(C)",
+    "164.514(e)(4)(iii)(A)(1)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_k1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_k2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_k3"
+    }
+   ],
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(i)(C)",
+    "164.512(f)(2)(ii)",
+    "164.512(k)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_k1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_k2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_k3"
+    }
+   ],
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(i)(C)",
+    "164.512(f)(2)(ii)",
+    "164.512(k)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_k1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_k2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_k3"
+    }
+   ],
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(i)(C)",
+    "164.512(f)(2)(ii)",
+    "164.512(k)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_k5",
+     "rule": "Seen_DateElement",
+     "firing": "9215cace19f7800d12e6880087958f79ceca7a8d188137a5c57e8ca0fb5dddd3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_k4",
+     "rule": "Seen_FullFacePhoto",
+     "firing": "0f99060bb1420acf18f3e01a46ef37238e0ed7182a3f2fe5684941a88f394d41",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_k3",
+     "rule": "Name_Protected",
+     "firing": "80b455a8bd22e0995cb5aced5a081bf7b446be7de872bf0c165a11ff7beda28c",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_k2",
+     "rule": "Zip_SmallUnit",
+     "firing": "1350af97e7e7b171a6f169f876a4d8f85a79819c93d876d4a841194d05c0f415",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_k1",
+     "rule": "Age_Over89",
+     "firing": "8bf760030e34935787652c3a2872456abf26de0434f08a6357567278dc2f56c8",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102",
+     "number": 102,
+     "id": "social-post_k1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878",
+     "resolved": "878",
+     "id": "social-post_k2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_k3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_k4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_k5"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(f)(2)(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103[Covered entity](2)",
+    "164.514(h)(1)(i)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_k5",
+     "rule": "Seen_DateElement",
+     "firing": "9215cace19f7800d12e6880087958f79ceca7a8d188137a5c57e8ca0fb5dddd3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_k4",
+     "rule": "Seen_FullFacePhoto",
+     "firing": "0f99060bb1420acf18f3e01a46ef37238e0ed7182a3f2fe5684941a88f394d41",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_k3",
+     "rule": "Name_Protected",
+     "firing": "80b455a8bd22e0995cb5aced5a081bf7b446be7de872bf0c165a11ff7beda28c",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_k2",
+     "rule": "Zip_SmallUnit",
+     "firing": "1350af97e7e7b171a6f169f876a4d8f85a79819c93d876d4a841194d05c0f415",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_k1",
+     "rule": "Age_Over89",
+     "firing": "8bf760030e34935787652c3a2872456abf26de0434f08a6357567278dc2f56c8",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102-year-old",
+     "number": 102,
+     "id": "social-post_k1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878 area",
+     "resolved": "878",
+     "id": "social-post_k2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_k3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_k4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_k5"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(f)(2)(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103[Covered entity](2)",
+    "164.514(h)(1)(i)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "stocksalt",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_k5",
+     "rule": "Seen_DateElement",
+     "firing": "9215cace19f7800d12e6880087958f79ceca7a8d188137a5c57e8ca0fb5dddd3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_k4",
+     "rule": "Seen_FullFacePhoto",
+     "firing": "0f99060bb1420acf18f3e01a46ef37238e0ed7182a3f2fe5684941a88f394d41",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_k3",
+     "rule": "Name_Protected",
+     "firing": "80b455a8bd22e0995cb5aced5a081bf7b446be7de872bf0c165a11ff7beda28c",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_k2",
+     "rule": "Zip_SmallUnit",
+     "firing": "1350af97e7e7b171a6f169f876a4d8f85a79819c93d876d4a841194d05c0f415",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_k1",
+     "rule": "Age_Over89",
+     "firing": "8bf760030e34935787652c3a2872456abf26de0434f08a6357567278dc2f56c8",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102-year-old",
+     "number": 102,
+     "id": "social-post_k1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878 area",
+     "resolved": "878",
+     "id": "social-post_k2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_k3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_k4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_k5"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(f)(2)(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103[Covered entity](2)",
+    "164.514(h)(1)(i)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  }
+ ],
+ "modelSeen": [],
+ "totals": {
+  "stockrag": {
+   "expected": 90,
+   "right": 69,
+   "wrongClause": 0,
+   "falsePos": 0,
+   "unsupported": 0,
+   "missed": 21
+  },
+  "stocksalt": {
+   "expected": 90,
+   "right": 87,
+   "wrongClause": 0,
+   "falsePos": 0,
+   "unsupported": 0,
+   "missed": 3
+  }
+ },
+ "used": {}
+}

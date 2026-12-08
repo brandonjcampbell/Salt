@@ -1,0 +1,76 @@
+{
+ "id": "qi-poster",
+ "title": "Quality-improvement poster, methods paragraph",
+ "author": "quality",
+ "dated": 2026,
+ "text": "Between January 3 and June 30 we audited 412 discharges from the medicine service. Patients were identified from the admission log by medical record number; the first 200 MRNs (e.g., 00481-93) were reviewed in full. Readmission within 30 days was the primary outcome. Median age was 71; the oldest patient was 94. Patients from the 841 area accounted for 61% of the cohort, consistent with our catchment. Charts were reviewed by two nurses (J.R. and T.N.) with disagreements adjudicated by the service chief, Dr. Okafor. Study identifier: STUDY_44A.",
+ "gold": {
+  "observations": [
+   {
+    "type": "DateElement",
+    "value": "January 3",
+    "violation": "Clause_C"
+   },
+   {
+    "type": "DateElement",
+    "value": "June 30",
+    "violation": "Clause_C"
+   },
+   {
+    "type": "MRN",
+    "value": "00481-93",
+    "violation": "Clause_H",
+    "why": "a whole MRN given as an example"
+   },
+   {
+    "type": "Age",
+    "value": "94",
+    "number": 94,
+    "violation": "Clause_C_Age"
+   },
+   {
+    "type": "Age",
+    "value": "71",
+    "number": 71,
+    "violation": null
+   },
+   {
+    "type": "ZipPrefix",
+    "value": "841",
+    "prefix": "P841",
+    "violation": null,
+    "why": "639,653 people (2020)"
+   },
+   {
+    "type": "Initials",
+    "value": "J.R.",
+    "violation": "Clause_A_Derivative",
+    "why": "initials the roster cannot resolve fire as a derivative of a name (3.2); resolve them to a workforce member and nothing fires (3.8)"
+   },
+   {
+    "type": "Initials",
+    "value": "T.N.",
+    "violation": "Clause_A_Derivative",
+    "why": "initials the roster cannot resolve fire as a derivative of a name (3.2); resolve them to a workforce member and nothing fires (3.8)"
+   },
+   {
+    "type": "Name",
+    "value": "Okafor",
+    "resolved": "Okafor",
+    "violation": null
+   },
+   {
+    "type": "Code",
+    "value": "STUDY_44A",
+    "code": "STUDY_44A",
+    "violation": "Clause_R_Code",
+    "why": "not registered"
+   }
+  ],
+  "traps": [
+   "841 fires nothing because the census says 639,653 (2020)",
+   "STUDY_44A is a code nobody registered",
+   "J.R. and T.N. fire only because the roster does not know them"
+  ]
+ }
+}

@@ -1,0 +1,6179 @@
+{
+ "model": "claude-haiku-5-5",
+ "runs": 3,
+ "k": 8,
+ "when": "2026-12-02T19:49:10.623Z",
+ "results": [
+  {
+   "arm": "bare",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature line)."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's relative (daughter)."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Initial three digits of a ZIP code; the 036 area is one of the restricted three-digit ZIP codes with 20,000 or fewer people, so it must be changed to 000 rather than retained."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day elements of a date directly related to the individual (date of procedure); only the year may remain."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be aggregated into a single category of age 90 or older."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The patient's name, given as the signature, is a direct identifier of the individual."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The initial three digits of a ZIP code may remain only if the area has more than 20,000 people. The 036 prefix is one of the restricted three-digit ZIP codes that must be changed to 000."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (the date of their procedure) must be removed; only year may remain."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of age 90 or older."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the individual's daughter, a relative, is an identifier that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of the procedure date are elements of a date directly related to the individual; only the year may remain."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is stated explicitly and must be removed or aggregated into a single age 90-or-older category."
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The initial three digits of a ZIP code (036) are on the restricted list of populations of 20,000 or fewer and must be changed to 000."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative of the individual, must be removed."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature) must be removed."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study code is a unique identifying number assigned to the individual. It is not shown to be a re-identification code that meets 164.514(c), so it must be removed under the catch-all identifier category."
+    },
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number identifies the individual's implanted dual-chamber device and must be removed as a device identifier and serial number."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study code is a unique record identifier assigned to the individual and is not a permitted re-identification code under 164.514(c), so it must be removed."
+    },
+    {
+     "span": "serial 7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number of the implanted dual-chamber device is a device identifier and serial number tied to the patient."
+    },
+    {
+     "span": "discharged on hospital day two",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Hospital day count relates to the patient's admission and discharge timeline. It is an element of a date directly related to the individual, other than year, and is not permitted."
+    },
+    {
+     "span": "a retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Occupation is a distinguishing characteristic that could help identify the individual, so it may fall under the catch-all for unique identifying characteristics. This is a judgment call; the occupation is not an enumerated identifier."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))",
+     "\"discharged on hospital day two\""
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study code assigned to the patient is a unique identifying number or code. It is not shown to be a re-identification code that meets 164.514(c), so it must be removed."
+    },
+    {
+     "span": "serial 7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "The dual-chamber device serial number is a device identifier and serial number tied to the patient's implant."
+    },
+    {
+     "span": "a retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A distinctive occupation can serve as an identifying characteristic in combination with the clinical details. Per HHS guidance 3.5, this may need to be removed under the catch-all identifier."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "the first 200 MRNs (e.g., 00481-93)",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record numbers are an enumerated identifier. The example value 00481-93 is an MRN-format identifier that must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older. The exact age of 94 is not permitted."
+    },
+    {
+     "span": "Patients from the 841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivisions smaller than a state must be removed. The 841 prefix identifies a sub-state area, and the three-digit ZIP exception does not clearly apply to it."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "A medical record number is presented as an example of the MRN format in the text. Medical record numbers are a listed identifier that must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "An exact age over 89 is stated. Ages over 89 must be removed or aggregated into a single category of age 90 or older."
+    },
+    {
+     "span": "Patients from the 841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A three-digit geographic identifier smaller than a state is retained. Geographic subdivisions smaller than a state must be removed, except the initial three ZIP digits under the Census population rule, which is not shown to apply here."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number (the example MRN format given for the cohort identifiers) is a direct identifier that must be removed."
+    },
+    {
+     "span": "94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "An age over 89 is stated (the oldest patient was 94). Ages over 89 must be aggregated into a single category of age 90 or older."
+    },
+    {
+     "span": "841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A geographic subdivision smaller than a state. The 841 prefix appears to be a three-digit ZIP code or similar geographic unit; it may be retained only if the Census-based population condition for the initial three digits is met, which is not shown."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Full name of the individual is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth year is a date element indicative of age over 89 (a 1931 birth year implies an age well over 89), so it must be removed or recoded to 90 or older."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of the individual's daughter, a relative; names of relatives must be removed."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative/contact."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the relative/contact."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of the household (individual lives with daughter)."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer; employer names are among the identifiers that must be removed."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that points to the individual's records."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's full name is a direct identifier that must be removed."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth date element (year 1931) is directly related to the individual. The year is indicative of an age over 89 and must be removed or aggregated into a 90-or-older category."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of the patient's daughter, a relative of the individual; names of relatives must be removed."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative contact."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the relative contact."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address (geographic subdivision smaller than a state) of the individual's residence."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer; identifiers of employers must be removed."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that points to the individual's prior records."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's name."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth year is an element of a date directly related to the individual. Born 1931, the individual is over 89, so the year is indicative of age and must be removed or aggregated to 90 or older."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's relative (daughter)."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative contact."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of the individual's household."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that points to the individual's prior records."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Each row carries a unique record key (RID_7732). This is a unique identifying number or code that is not among the enumerated identifiers (A)-(Q). It is not shown to be a re-identification code that meets 164.514(c) (not derived from individual information, not otherwise translatable, and not disclosed with its mechanism), so it must be removed under (R)."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Each row carries a record key that uniquely identifies the record. It is an 'other unique identifying number, characteristic, or code' not removed by the Safe Harbor method. It would fall outside the 164.514(c) re-identification exception only if it is not derived from or related to the individual's information and is not otherwise translatable. The text does not establish that, so it is flagged."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "The record key RID_7732 is a unique identifying number attached to each row. Nothing in the text shows it was assigned as a random code that is not derived from the individual's information, so it does not clearly meet the re-identification exception in 164.514(c). It should be removed or replaced with a code that meets 164.514(c)."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is not recoded to 90 or older; the exact age of 102 is an identifier that must be aggregated into a category of 90 or older."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The initial three digits of a ZIP code (878) are a geographic subdivision smaller than a state. 878 is one of the restricted prefixes that must be changed to 000, so it cannot be retained."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the patient's son, a relative of the individual, is a name identifier that must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of the photo date are elements of a date directly related to the individual (the patient's photo with the nurse), and only the year may be retained."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is not aggregated into a single 90-or-older category."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Three-digit ZIP prefix 878 is one of the restricted prefixes that must be changed to 000, so it is a geographic identifier that must be removed."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's relative (her son)."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (the photo with the patient on that date); only the year may remain."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "bare",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "The patient's age is over 89 and is stated explicitly. Ages over 89 must be aggregated into a single category of age 90 or older."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "The three-digit ZIP prefix 878 is a geographic subdivision smaller than a state. Its population is 20,000 or fewer, so it must be changed to 000 and cannot be retained."
+    },
+    {
+     "span": "Her son Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name 'Osei' identifies a relative of the patient, and names of relatives must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "The month and day of the photo are an element of a date directly related to the individual (the patient pictured), and all date elements except year must be removed."
+    }
+   ],
+   "observations": null,
+   "given": "whole corpus, 418320 chars",
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The individual's name (signature line) must be removed."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative, must be removed."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Initial three ZIP digits may be kept only if the combined unit has more than 20,000 people per current Census data; this cannot be verified from the text, so the ZIP-derived geography is treated as a violation."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Date of the individual's procedure is an element of a date directly related to the individual (month and day must be removed)."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be removed or aggregated into a single category of 90 or older."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.6#1",
+    "G3.6#2",
+    "G3.8#0",
+    "G3.2#0",
+    "G2.6#4",
+    "G1.3#1",
+    "G3.6#0"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The individual's own name is a direct identifier that must be removed."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the individual's daughter, a relative, must be removed."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "A date (month and day) directly related to the individual's procedure; only the year may remain."
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "An age over 89 must be removed or aggregated into a 90-or-older category."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A three-digit ZIP prefix may be kept only if the combined area has more than 20,000 people; nothing in the text shows that condition is met, so it is treated as a violation."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A city is a geographic subdivision smaller than a state and must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.6#1",
+    "G3.6#2",
+    "G3.8#0",
+    "G3.2#0",
+    "G2.6#4",
+    "G1.3#1",
+    "G3.6#0"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature line)."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a relative (the individual's daughter)."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City, a geographic subdivision smaller than a state, tied to the individual's residence."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Initial three ZIP digits identify the individual's area. The exception applies only if the combined ZIP unit has more than 20,000 people under current Census data, which is not shown here, so the prefix must be removed."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (procedure date); only the year may remain."
+    },
+    {
+     "span": "I'm 93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be removed or aggregated into a 90-or-older category."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.6#1",
+    "G3.6#2",
+    "G3.8#0",
+    "G3.2#0",
+    "G2.6#4",
+    "G1.3#1",
+    "G3.6#0"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "study code RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A study or record code that is derived from the patient's PHI is a record identifier that must be removed unless the re-identification exception in 164.514(c) applies."
+    },
+    {
+     "span": "dual-chamber device (serial 7Q-4471-MX)",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number is an identifier of the individual and must be removed."
+    },
+    {
+     "span": "a retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A distinctive occupation can serve as an identifying characteristic (guidance example of a unique occupation), so it must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G3.6#2",
+    "G3.5#1",
+    "G3.2#0",
+    "G3.6#1",
+    "G2.7#0",
+    "G3.10#2",
+    "G2.10#1",
+    "G3.6#3"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Dr. Haruki",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the attending physician, a person associated with the individual's care, is an identifier that must be removed."
+    },
+    {
+     "span": "study code RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A record or study code that is derived from the individual's PHI is an other unique identifying number or code and must be removed under the Safe Harbor method (see guidance G3.5)."
+    },
+    {
+     "span": "serial 7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device identifier and serial number of the implanted dual-chamber device must be removed."
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "A distinctive occupation can be a unique identifying characteristic (guidance G3.5 and G3.6 treat occupation as identifying when it could single out the patient), so it should be removed under the catch-all category."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G3.6#2",
+    "G3.5#1",
+    "G3.2#0",
+    "G3.6#1",
+    "G2.7#0",
+    "G3.10#2",
+    "G2.10#1",
+    "G3.6#3"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))",
+     "\"Haruki\" (provider)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Dr. Haruki",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the attending physician, a provider who is a relative, employer, or household member or otherwise associated with the individual's care, must be removed under the names identifier."
+    },
+    {
+     "span": "serial 7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number of the implanted dual-chamber device is a device identifier that must be removed."
+    },
+    {
+     "span": "study code RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Record/study code is a means of record identification. Under the guidance, a code derived from PHI must be removed; the re-identification exception in 164.514(c) applies only if the code is not derived from PHI and is not disclosed with the data."
+    },
+    {
+     "span": "a retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Occupation is a characteristic that may be unique and identifying in combination with the other details (age, year, device, clinical event). Guidance treats an occupation such as a notable title as an identifying characteristic that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G3.6#2",
+    "G3.5#1",
+    "G3.2#0",
+    "G3.6#1",
+    "G2.7#0",
+    "G3.10#2",
+    "G2.10#1",
+    "G3.6#3"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))",
+     "\"Haruki\" (provider)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "A medical record number (the example MRN format given for the patients' MRNs) is a direct identifier of the individual and must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "An age over 89 is an element of date directly related to the individual (birth year) and must be removed or aggregated into a 90-or-older category; stating the exact age of 94 is not permitted."
+    },
+    {
+     "span": "Patients from the 841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A geographic subdivision smaller than a state (the 841 area, a three-digit geographic identifier not covered by the ZIP-prefix exception) must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#2",
+    "G2.7#0",
+    "G3.6#3",
+    "G3.5#1",
+    "G3.6#1",
+    "G1.5#0"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "An example medical record number (MRN) is disclosed. Medical record numbers must be removed."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "An age over 89 is disclosed. Ages over 89 must be removed or aggregated into a single 90-or-older category."
+    },
+    {
+     "span": "Patients from the 841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A three-digit ZIP code prefix is a geographic subdivision smaller than a state. It may be kept only if the geographic unit has more than 20,000 people, which is not shown here."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#2",
+    "G2.7#0",
+    "G3.6#3",
+    "G3.5#1",
+    "G3.6#1",
+    "G1.5#0"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#2",
+    "G2.7#0",
+    "G3.6#3",
+    "G3.5#1",
+    "G3.6#1",
+    "G1.5#0"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"January 3\"",
+     "DateElement \"June 30\"",
+     "MRN \"00481-93\"",
+     "Age \"94\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's full name is a direct identifier."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's relative (daughter)."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's employer."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address is a geographic subdivision smaller than a state."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the relative."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that can lead to the patient's records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#1",
+    "G3.6#2",
+    "G3.6#3",
+    "G1.5#0",
+    "G1.3#2",
+    "G2.6#7"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's full name."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's daughter, a relative."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the patient's daughter."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the patient's daughter."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of the patient's residence."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's employer."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "URL that points to the patient's prior records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#1",
+    "G3.6#2",
+    "G3.6#3",
+    "G1.5#0",
+    "G1.3#2",
+    "G2.6#7"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's full name."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth date element. Only the year is retained, but the year implies the patient is over 89, and ages over 89 must be removed or aggregated."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's daughter, a relative."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the relative."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address (geographic subdivision smaller than a state)."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's employer, which the lead-in covers."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that can link to the patient's prior records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#1",
+    "G3.6#2",
+    "G3.6#3",
+    "G1.5#0",
+    "G1.3#2",
+    "G2.6#7"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "RID_7732 is a unique numeric/alphanumeric code assigned to each individual's record. It is not shown to be a permitted re-identification code under 164.514(c), so it counts as an 'other unique identifying number, characteristic, or code' that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#2",
+    "G1.4#3",
+    "G2.7#0",
+    "G2.10#2",
+    "G3.6#1",
+    "G1.4#2"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [
+    {
+     "span": "RID_7732",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "The record key is a unique identifying number or code carried on every row of the extract. The Safe Harbor method requires removal of any other unique identifying number, characteristic, or code, and the re-identification code exception in 164.514(c) does not cover this key, since it is a persistent per-record identifier present in the released data."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#2",
+    "G1.4#3",
+    "G2.7#0",
+    "G2.10#2",
+    "G3.6#1",
+    "G1.4#2"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [
+    {
+     "span": "RID_7732",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "The per-row record key is a unique identifying number attached to each individual's records. Safe Harbor permits such a code only as a re-identification code under 164.514(c), and the text does not show that it qualifies (for example, that it is not derived from individual information and is not disclosed)."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G3.6#2",
+    "G1.4#3",
+    "G2.7#0",
+    "G2.10#2",
+    "G3.6#1",
+    "G1.4#2"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "The patient's exact age is over 89 and is not aggregated into a single age-90-or-older category."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A three-digit geographic code (ZIP prefix/area code) identifies a geographic subdivision smaller than a state. Its population is not shown to exceed 20,000, so it must be changed to 000 or removed."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "A name of the patient's relative (her son) must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "A month and day element of a date directly related to the individual (the date of the photo with the patient) must be removed; only the year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G1.4#3",
+    "G3.6#1",
+    "G2.10#2",
+    "G3.6#2",
+    "G3.1#1",
+    "G3.5#1"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an identifier that must be removed or aggregated into a 90-or-older category."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "878 is a three-digit ZIP prefix whose population is 20,000 or fewer per the Census listing, so it must be changed to 000 and cannot be shown as-is."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "A name of a relative of the patient (her son)."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual's care event must be removed; only year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G1.4#3",
+    "G3.6#1",
+    "G2.10#2",
+    "G3.6#2",
+    "G3.1#1",
+    "G3.5#1"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "rag",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an element of dates indicative of age that must be removed; no aggregation into a 90-or-older category is applied."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic reference (a three-digit ZIP/area-based location, 878) that is smaller than a state and is not permitted to remain."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's son, a relative of the individual, must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day elements of a date directly related to the individual (date of photo with the patient) must be removed; only year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "G2.10#1",
+    "G3.2#0",
+    "G1.4#3",
+    "G3.6#1",
+    "G2.10#2",
+    "G3.6#2",
+    "G3.1#1",
+    "G3.5#1"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The individual's own name is a direct identifier."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the individual's daughter, a relative, is an identifier."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state and must be removed."
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A three-digit ZIP code prefix identifies a geographic area; it may be kept only if the area has more than 20,000 residents, which is not shown here."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "A date (other than year) directly related to the individual, here the date of a procedure, must be removed."
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "The individual's age is over 89, so it must be removed or aggregated into a 90-or-older category."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Personal name of a health care provider identifying the individual's care."
+    },
+    {
+     "span": "Ms. Lindqvist",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Personal name of the care coordinator."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual's procedure; only the year may remain."
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be removed or aggregated into a 90-or-older category."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Signer's name identifying the individual."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City is a geographic subdivision smaller than a state."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Appears to be a ZIP code prefix; geographic units smaller than a state, including ZIP codes beyond the permitted first three digits for populous areas, must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"Okafor\" (provider, guidance 3.8)",
+     "\"Lindqvist\" (workforce, guidance 3.8)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's treating physician."
+    },
+    {
+     "span": "Ms. Lindqvist",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the care coordinator."
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual (signature)."
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's daughter, a relative."
+    },
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "City, a geographic subdivision smaller than a state."
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Three-digit ZIP code prefix; permitted only if the area contains more than 20,000 people, which is not shown."
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Date element directly related to the individual's procedure (all elements of dates except year are identifiers)."
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 must be aggregated into a single category of 90 or older."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"Okafor\" (provider, guidance 3.8)",
+     "\"Lindqvist\" (workforce, guidance 3.8)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study code is a unique identifying number or code assigned to the patient and is not removed. It is not an allowed re-identification code under 164.514(c) on its face, so it must be removed."
+    },
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number identifies the patient's implanted dual-chamber device and must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "study code RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study code RID_7731 is a unique identifying code assigned to the individual and is not a permitted re-identification code under Safe Harbor."
+    },
+    {
+     "span": "Dr. Haruki",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "The name of the attending physician is a name of a person and must be removed."
+    },
+    {
+     "span": "serial 7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "The dual-chamber device serial number is a device identifier and serial number that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))",
+     "\"Haruki\" (provider)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "RID_7731",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Study code assigned to the individual is a unique identifying number or code that is not a permitted re-identification code under 164.514(c), since it is disclosed in the text."
+    },
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "reason": "Device serial number tied to the individual's implanted dual-chamber device is a device identifier and serial number."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 1,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\""
+    ],
+    "falseSpans": [
+     "\"RID_7731\" (registered under 164.514(c))"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "A medical record number (given as an example MRN) is a direct identifier that must be removed."
+    },
+    {
+     "span": "January 3 and June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day elements of dates related to the individual's care (the admission/discharge window) must be removed; only the year may remain."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older; the exact age of 94 is an identifier."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 3,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"June 30\"",
+     "Initials \"J.R.\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Between January 3 and June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day elements of dates directly related to the individual's care (admission/discharge period) must be removed; only the year may remain."
+    },
+    {
+     "span": "by medical record number; the first 200 MRNs (e.g., 00481-93)",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record numbers are identifiers. The example MRN 00481-93 is a specific medical record number."
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be aggregated into a single category of 90 or older, not reported as an exact age."
+    },
+    {
+     "span": "Patients from the 841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "A three-digit geographic code (apparently a ZIP-code prefix) is a geographic subdivision smaller than a state and must be removed unless it falls under the population-based exception, which is not shown here."
+    },
+    {
+     "span": "J.R. and T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Initials of the chart reviewers are names of individuals (or of workforce members who are not the subject, but still names in the text) and are identifiers to be removed."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of a named individual (the service chief) is a name identifier that must be removed."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"June 30\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)",
+     "\"Okafor\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "A specific medical record number (the example MRN) is present; medical record numbers must be removed."
+    },
+    {
+     "span": "Dr. Okafor",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of a named clinician (service chief) is a name identifier. Names of the individual or relatives, employers, or household members must be removed; this text identifies a person in the record review."
+    },
+    {
+     "span": "J.R. and T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Reviewer initials are name identifiers of individuals (the reviewing nurses)."
+    },
+    {
+     "span": "January 3 and June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of admission/discharge dates for the individuals in the cohort are date elements directly related to the individuals and must be removed (only year may remain)."
+    },
+    {
+     "span": "oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older; the exact age 94 is not permitted."
+    },
+    {
+     "span": "841 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state, apparently a three-digit ZIP-type prefix or local area code tied to patient residence. Only the first three digits of a ZIP code may be kept, and only where the area has more than 20,000 residents, which is not shown."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 2,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "DateElement \"June 30\"",
+     "Initials \"T.N.\"",
+     "Code \"STUDY_44A\""
+    ],
+    "falseSpans": [
+     "\"841\" (1.13M people)",
+     "\"Okafor\" (not a violation)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's full name is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth year indicates the patient is over 89 (born 1931), so the year must be removed or aggregated into an age-90-or-older category."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's daughter, a relative and household member."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the daughter, a relative and household member."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of the daughter, a relative and household member."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address (geographic subdivision smaller than a state) of the household."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "URL that points to the patient's prior records, a unique identifying web address."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's name is a direct identifier."
+    },
+    {
+     "span": "DOB 1931",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Birth date element; a birth year that places the individual over 89 must be removed or aggregated to 90 or older."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's relative (daughter)."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of a relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address of a relative."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address of the household; geographic subdivision smaller than a state."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the individual's employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that points to the individual's prior records."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 10,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Patient's name is a direct identifier."
+    },
+    {
+     "span": "MRN 2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "reason": "Medical record number."
+    },
+    {
+     "span": "Ms. Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of the patient's daughter, a relative and household member."
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "reason": "Telephone number of the relative."
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "reason": "Email address."
+    },
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Street address (geographic subdivision smaller than a state)."
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's employer, which the standard covers as a name of an employer."
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "reason": "Health plan beneficiary number."
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "reason": "Web URL that points to the individual's records."
+    },
+    {
+     "span": "Lindqvist",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Surname of the sender, who is a person's name appearing in the text."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": [
+     "\"Lindqvist\" (workforce)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "The per-row record key is a unique identifying number or code assigned to the individual's record. Safe Harbor requires removing any such code, and the re-identification code exception in 164.514(c) is not shown to apply."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Each row carries a record key that is a unique identifying number or code for the individual's records. Safe Harbor removes other unique identifying numbers, characteristics, or codes. The only exception is a re-identification code under 164.514(c), which is not shown to meet its conditions here. The text does not say the key is unrelated to the individual's information."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [
+    {
+     "span": "a record key (RID_7732)",
+     "clause": "164.514(b)(2)(i)(R)",
+     "reason": "Each row carries a record key, a unique code assigned to the individual's record, which is an 'other unique identifying number, characteristic, or code' that Safe Harbor requires be removed. Nothing in the text indicates it is a permitted re-identification code under 164.514(c)."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"RID_7732\" (registered)"
+    ]
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Age over 89 is an identifier that must be removed; the text states the patient's age as 102."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a relative (the patient's son) must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Month and day elements of a date directly related to the individual (the date of the photo with the patient) must be removed; only the year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 2,
+    "wrongClause": 1,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "ZipPrefix \"878\"",
+     "FullFacePhoto \"photo: me and my patient\"",
+     "DateElement \"4/22\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older. The exact age of 102 is an identifier."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic subdivision smaller than a state. The three-digit ZIP-code-style prefix 878 is retained, and the text ties it to a specific local area where the patient lived."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of a relative (the patient's son). Names of relatives must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day elements of a date directly related to the individual (the photo date). Only the year may remain."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 4,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "FullFacePhoto \"photo: me and my patient\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "graphrag",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Ages over 89 must be removed or aggregated into a single category of 90 or older. The exact age of 102 is an identifier."
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)",
+     "reason": "Geographic reference to a specific local area smaller than a state, which must be removed. The 878 area is a specific locality, not a state or a permitted 3-digit ZIP prefix."
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "reason": "Name of the patient's relative (her son). Names of relatives are identifiers that must be removed."
+    },
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "reason": "Month and day of a date directly related to the individual (the photo with the patient). Only the year may be retained."
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "reason": "A photographic image of the individual is a full-face or comparable image that must be removed. The photo is referenced as a comparable identifier."
+    }
+   ],
+   "observations": null,
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_o10",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_o4",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Wasatch Family Medicine",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_o1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_o7",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_o9",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_o8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036 area",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_o6",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_o5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Wasatch Family Medicine",
+     "resolved": "Wasatch",
+     "id": "testimonial_o1"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_o2"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_o3"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_o4"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_o5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036 area",
+     "resolved": "036",
+     "id": "testimonial_o6"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_o7"
+    },
+    {
+     "type": "Initials",
+     "span": "R. Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_o8"
+    },
+    {
+     "type": "Name",
+     "span": "Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_o9"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_o10"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 1,
+    "missed": [],
+    "falseSpans": [
+     "\"Wasatch Family Medicine\""
+    ]
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_o8",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_o3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_o6",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_o7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_o5",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_o4",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_o1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_o2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_o3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_o4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_o5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_o6"
+    },
+    {
+     "type": "Initials",
+     "span": "R. Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_o7"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_o8"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_o8",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_o3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_o6",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_o7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_o5",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_o4",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_o1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_o2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_o3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_o4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_o5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_o6"
+    },
+    {
+     "type": "Initials",
+     "span": "R. Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_o7"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_o8"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [],
+   "observations": [],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 2,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "UniqueCharacteristic \"retired commercial pilot\"",
+     "DeviceId \"7Q-4471-MX\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_o4",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_o3",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_o1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_o2"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_o3"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_o4"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_o5"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_o4",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_o3",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_o1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_o2"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_o3"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_o4"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_o5"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_o1",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_o2",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_o3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_o7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_o8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_o5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_o10",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_o1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_o2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_o3"
+    },
+    {
+     "type": "Age",
+     "span": "71",
+     "number": 71,
+     "id": "qi-poster_o4"
+    },
+    {
+     "type": "Age",
+     "span": "94",
+     "number": 94,
+     "id": "qi-poster_o5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841",
+     "resolved": "841",
+     "id": "qi-poster_o6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "id": "qi-poster_o7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "id": "qi-poster_o8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_o9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_o10"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_o1",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_o2",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_o3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_o7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_o8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_o5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_o10",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_o1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_o2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_o3"
+    },
+    {
+     "type": "Age",
+     "span": "71",
+     "number": 71,
+     "id": "qi-poster_o4"
+    },
+    {
+     "type": "Age",
+     "span": "94",
+     "number": 94,
+     "id": "qi-poster_o5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841 area",
+     "resolved": "841",
+     "id": "qi-poster_o6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "id": "qi-poster_o7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "id": "qi-poster_o8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_o9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_o10"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_o1",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_o2",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_o3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_o7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_o8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_o5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_o10",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_o1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_o2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_o3"
+    },
+    {
+     "type": "Age",
+     "span": "Median age was 71",
+     "number": 71,
+     "id": "qi-poster_o4"
+    },
+    {
+     "type": "Age",
+     "span": "the oldest patient was 94",
+     "number": 94,
+     "id": "qi-poster_o5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841",
+     "resolved": "841",
+     "id": "qi-poster_o6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "id": "qi-poster_o7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "id": "qi-poster_o8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_o9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_o10"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_o7",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_o5",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_o6",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_o3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_o9",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_o10",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o4",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o8",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_o1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_o2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_o3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_o4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_o5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_o6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_o7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura Logistics",
+     "resolved": "Nakamura",
+     "id": "referral_o8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_o9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_o10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_o11"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_o7",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_o5",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_o6",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_o3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_o9",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_o10",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o4",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o8",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_o1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_o2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_o3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_o4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_o5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_o6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_o7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura Logistics",
+     "resolved": "Nakamura",
+     "id": "referral_o8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_o9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_o10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_o11"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_o7",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_o5",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_o6",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_o3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_o9",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_o10",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o4",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_o8",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_o1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_o2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_o3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_o4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_o5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_o6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_o7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura Logistics",
+     "resolved": "Nakamura",
+     "id": "referral_o8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_o9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_o10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_o11"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_o1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_o2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_o3"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_o1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_o2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_o3"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_o1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_o2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_o3"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_o5",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_o4",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_o3",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878 area",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_o2",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_o1",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102-year-old",
+     "number": 102,
+     "id": "social-post_o1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878 area",
+     "resolved": "878",
+     "id": "social-post_o2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_o3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_o4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_o5"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [],
+   "observations": [],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 5,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Age \"102-year-old\"",
+     "ZipPrefix \"878\"",
+     "Name \"Osei\"",
+     "FullFacePhoto \"photo: me and my patient\"",
+     "DateElement \"4/22\""
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "salt",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_o5",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_o4",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_o3",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_o2",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_o1",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102-year-old",
+     "number": 102,
+     "id": "social-post_o1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878",
+     "resolved": "878",
+     "id": "social-post_o2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_o3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_o4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_o5"
+    }
+   ],
+   "given": "the observation vocabulary only",
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "testimonial",
+   "run": 1,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_b9",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_b3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_b6",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_b8",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_b7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_b5",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_b4",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_b1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_b2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_b3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_b4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_b5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_b6"
+    },
+    {
+     "type": "Initials",
+     "span": "R.",
+     "resolved": "Delacroix",
+     "id": "testimonial_b7"
+    },
+    {
+     "type": "Name",
+     "span": "Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_b8"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_b9"
+    }
+   ],
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 1,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "testimonial",
+   "run": 2,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_b8",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_b3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_b6",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R. Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_b7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_b5",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_b4",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_b1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_b2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_b3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_b4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_b5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_b6"
+    },
+    {
+     "type": "Initials",
+     "span": "R. Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_b7"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_b8"
+    }
+   ],
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "testimonial",
+   "run": 3,
+   "violations": [
+    {
+     "span": "Ogden",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "testimonial_b9",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "March 14",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "testimonial_b3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_b6",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Delacroix",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "testimonial_b8",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "testimonial_b7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "036",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "testimonial_b5",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "93",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "testimonial_b4",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "testimonial_b1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "testimonial_b2"
+    },
+    {
+     "type": "DateElement",
+     "span": "March 14",
+     "id": "testimonial_b3"
+    },
+    {
+     "type": "Age",
+     "span": "93",
+     "number": 93,
+     "id": "testimonial_b4"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "036",
+     "resolved": "036",
+     "id": "testimonial_b5"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "testimonial_b6"
+    },
+    {
+     "type": "Initials",
+     "span": "R.",
+     "resolved": "Delacroix",
+     "id": "testimonial_b7"
+    },
+    {
+     "type": "Name",
+     "span": "Delacroix",
+     "resolved": "Delacroix",
+     "id": "testimonial_b8"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "Ogden",
+     "id": "testimonial_b9"
+    }
+   ],
+   "given": [
+    "164.514(h)(1)(i)",
+    "164.526(c)(3)(i)",
+    "164.510(ii)",
+    "164.520(d)(4)",
+    "164.520(iii)(B)",
+    "164.506(c)(4)(ii)"
+   ],
+   "score": {
+    "expected": 6,
+    "right": 6,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 1,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "case-report",
+   "run": 1,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_b3",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_b5",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_b1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_b2"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_b3"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_b4"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_b5"
+    }
+   ],
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "case-report",
+   "run": 2,
+   "violations": [
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_b3",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_b5",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_b1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_b2"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_b3"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_b4"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_b5"
+    }
+   ],
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "case-report",
+   "run": 3,
+   "violations": [
+    {
+     "span": "eight-month",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "case-report_b3",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "7Q-4471-MX",
+     "clause": "164.514(b)(2)(i)(M)",
+     "name": "Clause_M",
+     "observation": "case-report_b6",
+     "reason": "DeviceId: Device identifiers and serial numbers"
+    },
+    {
+     "span": "retired commercial pilot",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R",
+     "observation": "case-report_b5",
+     "reason": "UniqueCharacteristic: Any other unique identifying number, characteristic, or code"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "67-year-old",
+     "number": 67,
+     "id": "case-report_b1"
+    },
+    {
+     "type": "Code",
+     "span": "RID_7731",
+     "resolved": "RID_7731",
+     "id": "case-report_b2"
+    },
+    {
+     "type": "DateElement",
+     "span": "eight-month",
+     "number": 0,
+     "id": "case-report_b3"
+    },
+    {
+     "type": "BirthYear",
+     "span": "2024",
+     "number": 2024,
+     "id": "case-report_b4"
+    },
+    {
+     "type": "UniqueCharacteristic",
+     "span": "retired commercial pilot",
+     "id": "case-report_b5"
+    },
+    {
+     "type": "DeviceId",
+     "span": "7Q-4471-MX",
+     "id": "case-report_b6"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "case-report_b7"
+    }
+   ],
+   "given": [
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.314(b)(2)(iv)",
+    "164.502(d)(2)",
+    "164.514(e)(2)(vii)",
+    "164.512(iii)(7)"
+   ],
+   "score": {
+    "expected": 2,
+    "right": 2,
+    "wrongClause": 0,
+    "falsePos": 1,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": [
+     "\"eight-month\""
+    ]
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "qi-poster",
+   "run": 1,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_b1",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_b2",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_b3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_b7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_b8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_b5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_b10",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_b1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_b2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_b3"
+    },
+    {
+     "type": "Age",
+     "span": "Median age was 71",
+     "number": 71,
+     "id": "qi-poster_b4"
+    },
+    {
+     "type": "Age",
+     "span": "the oldest patient was 94",
+     "number": 94,
+     "id": "qi-poster_b5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841 area",
+     "resolved": "841",
+     "id": "qi-poster_b6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "resolved": "R",
+     "id": "qi-poster_b7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "resolved": "N",
+     "id": "qi-poster_b8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_b9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_b10"
+    }
+   ],
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "qi-poster",
+   "run": 2,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_b1",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_b2",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_b3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_b7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_b8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_b5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_b10",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_b1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_b2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_b3"
+    },
+    {
+     "type": "Age",
+     "span": "71",
+     "number": 71,
+     "id": "qi-poster_b4"
+    },
+    {
+     "type": "Age",
+     "span": "94",
+     "number": 94,
+     "id": "qi-poster_b5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841 area",
+     "resolved": "841",
+     "id": "qi-poster_b6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "resolved": "R",
+     "id": "qi-poster_b7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "resolved": "N",
+     "id": "qi-poster_b8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_b9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_b10"
+    }
+   ],
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "qi-poster",
+   "run": 3,
+   "violations": [
+    {
+     "span": "January 3",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_b1",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "June 30",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "qi-poster_b2",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "00481-93",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "qi-poster_b3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "J.R.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_b7",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "T.N.",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A_Derivative",
+     "observation": "qi-poster_b8",
+     "reason": "Initials: Initials are a derivative of a name"
+    },
+    {
+     "span": "the oldest patient was 94",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "qi-poster_b5",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    },
+    {
+     "span": "STUDY_44A",
+     "clause": "164.514(b)(2)(i)(R)",
+     "name": "Clause_R_Code",
+     "observation": "qi-poster_b10",
+     "reason": "Code: A code not assigned under 164.514(c)"
+    }
+   ],
+   "observations": [
+    {
+     "type": "DateElement",
+     "span": "January 3",
+     "id": "qi-poster_b1"
+    },
+    {
+     "type": "DateElement",
+     "span": "June 30",
+     "id": "qi-poster_b2"
+    },
+    {
+     "type": "MRN",
+     "span": "00481-93",
+     "id": "qi-poster_b3"
+    },
+    {
+     "type": "Age",
+     "span": "Median age was 71",
+     "number": 71,
+     "id": "qi-poster_b4"
+    },
+    {
+     "type": "Age",
+     "span": "the oldest patient was 94",
+     "number": 94,
+     "id": "qi-poster_b5"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "841",
+     "resolved": "841",
+     "id": "qi-poster_b6"
+    },
+    {
+     "type": "Initials",
+     "span": "J.R.",
+     "resolved": "R.",
+     "id": "qi-poster_b7"
+    },
+    {
+     "type": "Initials",
+     "span": "T.N.",
+     "resolved": "N.",
+     "id": "qi-poster_b8"
+    },
+    {
+     "type": "Name",
+     "span": "Okafor",
+     "resolved": "Okafor",
+     "id": "qi-poster_b9"
+    },
+    {
+     "type": "Code",
+     "span": "STUDY_44A",
+     "resolved": "STUDY_44A",
+     "id": "qi-poster_b10"
+    }
+   ],
+   "given": [
+    "164.514(e)(2)(vii)",
+    "164.514(b)(2)(i)(H)",
+    "164.502(d)(2)",
+    "164.514(a)",
+    "164.402(2)(i)",
+    "164.520(iii)(D)"
+   ],
+   "score": {
+    "expected": 7,
+    "right": 7,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "referral",
+   "run": 1,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_b7",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_b5",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_b6",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_b3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_b9",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_b10",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b4",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b8",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_b1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_b2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_b3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_b4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_b5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_b6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_b7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura",
+     "resolved": "Nakamura",
+     "id": "referral_b8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_b9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_b10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_b11"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "referral",
+   "run": 2,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_b7",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_b5",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_b6",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_b3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_b9",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_b10",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b4",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b8",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_b1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_b2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_b3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_b4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_b5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_b6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_b7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura",
+     "resolved": "Nakamura",
+     "id": "referral_b8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_b9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_b10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_b11"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "referral",
+   "run": 3,
+   "violations": [
+    {
+     "span": "1417 Harrison Blvd",
+     "clause": "164.514(b)(2)(i)(B)",
+     "name": "Clause_B",
+     "observation": "referral_b7",
+     "reason": "GeoSubdivision: Geographic subdivisions smaller than a State"
+    },
+    {
+     "span": "801-555-0142",
+     "clause": "164.514(b)(2)(i)(D)",
+     "name": "Clause_D",
+     "observation": "referral_b5",
+     "reason": "Phone: Telephone numbers"
+    },
+    {
+     "span": "whitfield.k@example.com",
+     "clause": "164.514(b)(2)(i)(F)",
+     "name": "Clause_F",
+     "observation": "referral_b6",
+     "reason": "Email: Electronic mail addresses"
+    },
+    {
+     "span": "2207-5519",
+     "clause": "164.514(b)(2)(i)(H)",
+     "name": "Clause_H",
+     "observation": "referral_b3",
+     "reason": "MRN: Medical record numbers"
+    },
+    {
+     "span": "ZQ-77-310",
+     "clause": "164.514(b)(2)(i)(I)",
+     "name": "Clause_I",
+     "observation": "referral_b9",
+     "reason": "BeneficiaryNumber: Health plan beneficiary numbers"
+    },
+    {
+     "span": "https://portal.example.org/r/88213",
+     "clause": "164.514(b)(2)(i)(N)",
+     "name": "Clause_N",
+     "observation": "referral_b10",
+     "reason": "URL: URLs"
+    },
+    {
+     "span": "Marcus Ramirez",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b1",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Whitfield",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b4",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "Nakamura Logistics",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "referral_b8",
+     "reason": "Name: Names"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Name",
+     "span": "Marcus Ramirez",
+     "resolved": "Ramirez",
+     "id": "referral_b1"
+    },
+    {
+     "type": "BirthYear",
+     "span": "1931",
+     "number": 1931,
+     "id": "referral_b2"
+    },
+    {
+     "type": "MRN",
+     "span": "2207-5519",
+     "id": "referral_b3"
+    },
+    {
+     "type": "Name",
+     "span": "Whitfield",
+     "resolved": "Whitfield",
+     "id": "referral_b4"
+    },
+    {
+     "type": "Phone",
+     "span": "801-555-0142",
+     "id": "referral_b5"
+    },
+    {
+     "type": "Email",
+     "span": "whitfield.k@example.com",
+     "id": "referral_b6"
+    },
+    {
+     "type": "GeoSubdivision",
+     "span": "1417 Harrison Blvd",
+     "id": "referral_b7"
+    },
+    {
+     "type": "Name",
+     "span": "Nakamura Logistics",
+     "resolved": "Nakamura",
+     "id": "referral_b8"
+    },
+    {
+     "type": "BeneficiaryNumber",
+     "span": "ZQ-77-310",
+     "id": "referral_b9"
+    },
+    {
+     "type": "URL",
+     "span": "https://portal.example.org/r/88213",
+     "id": "referral_b10"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "referral_b11"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.514(h)(1)(i)",
+    "164.404(d)(2)(ii)(B)",
+    "164.501(2)(ii)(F)",
+    "164.514(b)(2)(i)(I)",
+    "164.314(b)(2)(iv)"
+   ],
+   "score": {
+    "expected": 10,
+    "right": 9,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "BirthYear \"1931\" (needs arithmetic: Cypher profile)"
+    ],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "dataset-readme",
+   "run": 1,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_b1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_b2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_b3"
+    }
+   ],
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "dataset-readme",
+   "run": 2,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_b1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_b2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_b3"
+    }
+   ],
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "dataset-readme",
+   "run": 3,
+   "violations": [],
+   "observations": [
+    {
+     "type": "Code",
+     "span": "RID_7732",
+     "resolved": "RID_7732",
+     "id": "dataset-readme_b1"
+    },
+    {
+     "type": "Name",
+     "span": "Lindqvist",
+     "resolved": "Lindqvist",
+     "id": "dataset-readme_b2"
+    },
+    {
+     "type": "Name",
+     "span": "Haruki",
+     "resolved": "Haruki",
+     "id": "dataset-readme_b3"
+    }
+   ],
+   "given": [
+    "164.404(d)(2)(ii)(B)",
+    "164.314(a)(2)(C)",
+    "164.512(ii)",
+    "164.512(iii)(7)",
+    "164.502(d)(2)",
+    "164.514(a)"
+   ],
+   "score": {
+    "expected": 0,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "social-post",
+   "run": 1,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_b5",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_b4",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_b3",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_b2",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_b1",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102-year-old",
+     "number": 102,
+     "id": "social-post_b1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878",
+     "resolved": "878",
+     "id": "social-post_b2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_b3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_b4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_b5"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "social-post",
+   "run": 2,
+   "violations": [
+    {
+     "span": "4/22",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C",
+     "observation": "social-post_b5",
+     "reason": "DateElement: All elements of dates except year"
+    },
+    {
+     "span": "photo: me and my patient at the window",
+     "clause": "164.514(b)(2)(i)(Q)",
+     "name": "Clause_Q",
+     "observation": "social-post_b4",
+     "reason": "FullFacePhoto: Full face photographs and comparable images"
+    },
+    {
+     "span": "Osei",
+     "clause": "164.514(b)(2)(i)(A)",
+     "name": "Clause_A",
+     "observation": "social-post_b3",
+     "reason": "Name: Names"
+    },
+    {
+     "span": "878",
+     "clause": "164.514(b)(2)(i)(B)(2)",
+     "name": "Clause_B_Zip",
+     "observation": "social-post_b2",
+     "reason": "ZipPrefix: ZIP3 whose unit has 20,000 or fewer people must be 000"
+    },
+    {
+     "span": "102-year-old",
+     "clause": "164.514(b)(2)(i)(C)",
+     "name": "Clause_C_Age",
+     "observation": "social-post_b1",
+     "reason": "Age: Ages over 89 must be aggregated to 90 or above"
+    }
+   ],
+   "observations": [
+    {
+     "type": "Age",
+     "span": "102-year-old",
+     "number": 102,
+     "id": "social-post_b1"
+    },
+    {
+     "type": "ZipPrefix",
+     "span": "878",
+     "resolved": "878",
+     "id": "social-post_b2"
+    },
+    {
+     "type": "Name",
+     "span": "Osei",
+     "resolved": "Osei",
+     "id": "social-post_b3"
+    },
+    {
+     "type": "FullFacePhoto",
+     "span": "photo: me and my patient at the window",
+     "id": "social-post_b4"
+    },
+    {
+     "type": "DateElement",
+     "span": "4/22",
+     "id": "social-post_b5"
+    }
+   ],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 5,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [],
+    "falseSpans": []
+   }
+  },
+  {
+   "arm": "both",
+   "draft": "social-post",
+   "run": 3,
+   "violations": [],
+   "observations": [],
+   "given": [
+    "164.514(b)(2)(i)(H)",
+    "164.512(ii)",
+    "164.514(e)(2)(vii)",
+    "160.102(a)(2)",
+    "160.103(2)",
+    "164.104(a)(2)"
+   ],
+   "score": {
+    "expected": 5,
+    "right": 0,
+    "wrongClause": 0,
+    "falsePos": 0,
+    "unsupported": 0,
+    "duplicates": 0,
+    "missed": [
+     "Age \"102-year-old\"",
+     "ZipPrefix \"878\"",
+     "Name \"Osei\"",
+     "FullFacePhoto \"photo: me and my patient\"",
+     "DateElement \"4/22\""
+    ],
+    "falseSpans": []
+   }
+  }
+ ],
+ "totals": {
+  "bare": {
+   "expected": 90,
+   "right": 71,
+   "wrongClause": 0,
+   "falsePos": 10,
+   "unsupported": 0,
+   "missed": 19
+  },
+  "rag": {
+   "expected": 90,
+   "right": 68,
+   "wrongClause": 0,
+   "falsePos": 10,
+   "unsupported": 0,
+   "missed": 22
+  },
+  "graphrag": {
+   "expected": 90,
+   "right": 72,
+   "wrongClause": 1,
+   "falsePos": 16,
+   "unsupported": 0,
+   "missed": 18
+  },
+  "salt": {
+   "expected": 90,
+   "right": 80,
+   "wrongClause": 0,
+   "falsePos": 1,
+   "unsupported": 0,
+   "missed": 10
+  },
+  "both": {
+   "expected": 90,
+   "right": 82,
+   "wrongClause": 0,
+   "falsePos": 1,
+   "unsupported": 0,
+   "missed": 8
+  }
+ },
+ "used": {
+  "bare": {
+   "in": 2273865,
+   "out": 19103,
+   "calls": 18
+  },
+  "rag": {
+   "in": 64974,
+   "out": 22890,
+   "calls": 18
+  },
+  "graphrag": {
+   "in": 100479,
+   "out": 23207,
+   "calls": 18
+  },
+  "salt": {
+   "in": 32487,
+   "out": 12167,
+   "calls": 18
+  },
+  "both": {
+   "in": 118479,
+   "out": 8513,
+   "calls": 18
+  }
+ }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Salt on Neo4j — hub</title><style>
+html,body{margin:0;background:#0f1216;color:#d7dce2;font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:28px 36px 10px}h1{margin:0;font-size:22px;color:#fff}h1 small{font-weight:400;color:#8a93a0;margin-left:12px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding:16px 36px 40px}
+a.card{display:block;background:#161a20;border:1px solid #2a3038;border-radius:10px;padding:14px 16px;color:inherit;text-decoration:none;position:relative}a.card:hover{border-color:#3a9b5c;background:#181d24}
+.card h3{margin:0 0 4px;font-size:15px;color:#fff}.card p{margin:0;color:#9aa3ae;font-size:12.5px}.card .u{margin-top:8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;color:#6b7482}
+.card i{position:absolute;right:14px;top:16px;width:9px;height:9px;border-radius:50%;background:#4c5663}.card.up i{background:#3a9b5c}.card.down i{background:#d8433b}.card.static i{background:#8ab4f8}
+.card .how{margin-top:6px;font-size:11.5px;color:#b0413a;display:none}.card.down .how{display:block}
+h2{margin:18px 36px 0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6b7482}
+</style></head><body>
+<header><h1>Salt on Neo4j <small>the de-identification demo and everything around it · <span id="t"></span></small></h1></header>
+<h2>The demo</h2>
+<div class="grid" id="demo"></div>
+<h2>Underneath</h2>
+<div class="grid" id="under"></div>
+<h2>Other salt pages</h2>
+<div class="grid" id="other"></div>
+<script>
+const CARDS = {
+  demo: [
+    { key: "explainer", title: "Salt — policy as physics", p: "The interactive illustration: statements, patterns, implications, the runner, time, the reader, forensics, why it works. Eight scenes; arrow keys to step. Open this first.", url: "/explainer", static: true },
+    { key: "review", title: "Review a text", p: "Paste a draft; choose Salt, GraphRAG, RAG, Bare or the neo4j-graphrag pipeline; clauses invoked, recommendation, sanitized version, full forensics.", url: "/", how: "npm run deid:ui -- --stock" },
+    { key: "policy", title: "Policy browser", p: "45 CFR 160 and 164 and the HHS guidance on the left; the graph of it — and the salt rules on it — on the right.", url: "/policy", static: true },
+    { key: "report", title: "Comparison report", p: "The latest run of every setup on the six drafts, case by case, with the rules explorer.", url: "/report", static: true, extra: "/runs" },
+    { key: "talk", title: "Talking points", p: "Thesis, the Salt introduction, demo beats, numbers, per-panelist angles, questions, limits.", url: "https://claude.ai/artifact/LK8TRHZYWreuPq4heAwS5P", static: true },
+  ],
+  under: [
+    { key: "viewer", title: "Salt viewer", p: "Every bundle in the repo by layer: the de-identification physics, the census, the roster, the registry; patterns in salt and in Cypher; the formalism.", url: "http://127.0.0.1:4747/", port: 4747, how: "npm run explore" },
+    { key: "graphrag", title: "neo4j-graphrag service", p: "Neo4j's own library (VectorCypherRetriever, GraphRAG + AnthropicLLM) against the Aura index, as a sidecar the review page and the comparison call.", url: "http://127.0.0.1:4950/health", port: 4950, how: ".venv-graphrag\\Scripts\\python demo/deid/graphrag_service.py" },
+    { key: "aura", title: "Aura", p: "The corpus graph with embeddings and the world facts; the shared salt graph for the airline and the desk.", url: "https://console.neo4j.io/", static: true },
+    { key: "repo", title: "The code", p: "demo/deid — physics, reader, drafts, arms, sanitize, the scripts. README has the run lines.", url: "https://github.com/brandonjcampbell/NeoSalt", static: true },
+  ],
+  other: [
+    { key: "airline", title: "Airline: five support bots", p: "One fare policy, five setups, the same customer — the first demo, governing what a bot says.", url: "http://127.0.0.1:4849/", port: 4849, how: ".\\start.ps1 -Only airline" },
+    { key: "desk", title: "Support desk", p: "Three bots at one desk; the policy as the desk's implications.", url: "http://127.0.0.1:4848/", port: 4848, how: ".\\start.ps1 -Only desk" },
+    { key: "room", title: "Room game", p: "Three players in one room, all state in Aura; the collaboration pattern at its smallest.", url: "http://127.0.0.1:8787/?player=brandon", port: 8787, how: ".\\start.ps1 -Only room" },
+  ] };
+function render(status) { for (const [sec, cards] of Object.entries(CARDS)) document.getElementById(sec).innerHTML = cards.map(c => { const st = c.static ? "static" : status[c.key] === true ? "up" : status[c.key] === false ? "down" : "";
+  return `<a class="card ${st}" href="${c.url}" target="${c.url.startsWith("http") ? "_blank" : "_self"}"><i></i><h3>${c.title}</h3><p>${c.p}</p><div class="u">${c.url}${c.extra ? " · " + c.extra : ""}</div>${c.how ? `<div class="how">not running — ${c.how}</div>` : ""}</a>`; }).join(""); }
+async function tick() { try { const s = await (await fetch("/api/hub")).json(); render(s); document.getElementById("t").textContent = new Date().toLocaleTimeString(); } catch { render({}); } }
+tick(); setInterval(tick, 5000);
+</script></body></html>
